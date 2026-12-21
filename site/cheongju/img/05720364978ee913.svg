@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#2B579A"/>
+  <rect x="0" y="0" width="400" height="28" fill="#1B3A6B"/>
+  <text x="12" y="19" font-family="Arial" font-size="12" fill="white" font-weight="bold">Microsoft Access — DB 구축 &amp; 테이블 설계</text>
+  <rect x="10" y="36" width="380" height="175" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="10" y="36" width="380" height="18" fill="#2B579A"/>
+  <text x="16" y="49" font-family="Arial" font-size="9" fill="white" font-weight="bold">테이블 디자인 뷰 — 회원정보</text>
+  <rect x="10" y="54" width="380" height="14" fill="#DCE6F5"/>
+  <text x="16" y="64" font-family="Arial" font-size="8" fill="#333" font-weight="bold">필드 이름</text>
+  <text x="150" y="64" font-family="Arial" font-size="8" fill="#333" font-weight="bold">데이터 형식</text>
+  <text x="270" y="64" font-family="Arial" font-size="8" fill="#333" font-weight="bold">설명</text>
+  <line x1="10" y1="68" x2="390" y2="68" stroke="#D0D0D0" stroke-width="0.5"/>
+  <rect x="10" y="68" width="380" height="14" fill="#EFF3FB"/>
+  <text x="16" y="79" font-family="Arial" font-size="9" fill="#2B579A">🔑 회원번호</text>
+  <text x="150" y="79" font-family="Arial" font-size="9" fill="#333">일련번호</text>
+  <text x="270" y="79" font-family="Arial" font-size="8" fill="#777">기본키 (자동증가)</text>
+  <line x1="10" y1="82" x2="390" y2="82" stroke="#EEE" stroke-width="0.5"/>
+  <text x="16" y="95" font-family="Arial" font-size="9" fill="#333">이름</text>
+  <text x="150" y="95" font-family="Arial" font-size="9" fill="#333">짧은 텍스트</text>
+  <text x="270" y="95" font-family="Arial" font-size="8" fill="#777">필수 입력</text>
+  <line x1="10" y1="98" x2="390" y2="98" stroke="#EEE" stroke-width="0.5"/>
+  <text x="16" y="111" font-family="Arial" font-size="9" fill="#333">가입일자</text>
+  <text x="150" y="111" font-family="Arial" font-size="9" fill="#333">날짜/시간</text>
+  <text x="270" y="111" font-family="Arial" font-size="8" fill="#777">형식: 간단한 날짜</text>
+  <line x1="10" y1="114" x2="390" y2="114" stroke="#EEE" stroke-width="0.5"/>
+  <text x="16" y="127" font-family="Arial" font-size="9" fill="#333">점수</text>
+  <text x="150" y="127" font-family="Arial" font-size="9" fill="#333">숫자</text>
+  <text x="270" y="127" font-family="Arial" font-size="8" fill="#777">유효성: &gt;=0 And &lt;=100</text>
+  <line x1="10" y1="130" x2="390" y2="130" stroke="#EEE" stroke-width="0.5"/>
+  <rect x="15" y="140" width="160" height="60" fill="#EFF3FB" rx="3" stroke="#2B579A" stroke-width="1"/>
+  <text x="22" y="153" font-family="Arial" font-size="8" fill="#2B579A" font-weight="bold">🔗 테이블 관계</text>
+  <rect x="22" y="158" width="60" height="35" fill="white" stroke="#2B579A" stroke-width="1" rx="2"/>
+  <text x="30" y="170" font-family="Arial" font-size="8" fill="#333" font-weight="bold">회원정보</text>
+  <text x="30" y="182" font-family="Arial" font-size="7" fill="#777">PK: 회원번호</text>
+  <line x1="82" y1="175" x2="102" y2="175" stroke="#2B579A" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="90" y="170" font-family="Arial" font-size="8" fill="#2B579A">1:N</text>
+  <rect x="103" y="158" width="60" height="35" fill="white" stroke="#2B579A" stroke-width="1" rx="2"/>
+  <text x="110" y="170" font-family="Arial" font-size="8" fill="#333" font-weight="bold">주문정보</text>
+  <text x="110" y="182" font-family="Arial" font-size="7" fill="#777">FK: 회원번호</text>
+  <rect x="185" y="140" width="200" height="60" fill="#F8FAFF" rx="3" stroke="#D0D0D0" stroke-width="1"/>
+  <text x="192" y="153" font-family="Arial" font-size="8" fill="#555" font-weight="bold">필드 속성</text>
+  <text x="192" y="166" font-family="Arial" font-size="7" fill="#777">필드 크기: 50</text>
+  <text x="192" y="178" font-family="Arial" font-size="7" fill="#777">형식: 짧은 텍스트</text>
+  <text x="192" y="190" font-family="Arial" font-size="7" fill="#777">필수: 예</text>
+</svg>

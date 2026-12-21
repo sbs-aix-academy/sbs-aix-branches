@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+<rect width="300" height="220" fill="#1a1a2e"/>
+<circle cx="150" cy="110" r="95" fill="none" stroke="#5B3FCC" stroke-width="1.5" opacity="0.4"/>
+<circle cx="150" cy="110" r="68" fill="none" stroke="#5B3FCC" stroke-width="1.5" opacity="0.6"/>
+<circle cx="150" cy="110" r="42" fill="none" stroke="#5B3FCC" stroke-width="2" opacity="0.9"/>
+<text x="150" y="94" text-anchor="middle" fill="#fff" font-size="11" font-family="sans-serif" font-weight="700">CX</text>
+<text x="150" y="108" text-anchor="middle" fill="#9B8EE8" font-size="11" font-family="sans-serif" font-weight="700">UX</text>
+<text x="150" y="122" text-anchor="middle" fill="#C5BDFF" font-size="11" font-family="sans-serif" font-weight="700">UI</text>
+<text x="150" y="200" text-anchor="middle" fill="#9B8EE8" font-size="9" font-family="sans-serif">사용자 중심 디자인 계층</text>
+<line x1="30" y1="40" x2="70" y2="75" stroke="#5B3FCC" stroke-width="1" opacity="0.5"/>
+<text x="26" y="37" fill="#999" font-size="8" font-family="sans-serif">Brand Strategy</text>
+<line x1="230" y1="40" x2="210" y2="70" stroke="#5B3FCC" stroke-width="1" opacity="0.5"/>
+<text x="200" y="37" fill="#999" font-size="8" font-family="sans-serif">Content</text>
+</svg>

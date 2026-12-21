@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(npx wrangler:*)",
+      "Bash(wrangler:*)",
+      "Bash(npm exec wrangler:*)",
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(git push origin main:*)",
+      "Bash(git push origin HEAD:main:*)",
+      "Bash(git push --force-with-lease:*)",
+      "Edit(/site/incheon/**)",
+      "Edit(/site/img/**)",
+      "Edit(/site/index.html)",
+      "Edit(/site/_headers)",
+      "Edit(/.github/**)",
+      "Edit(/tools/**)",
+      "Edit(/CLAUDE.md)",
+      "Edit(/.claude/**)",
+      "Write(/site/incheon/**)",
+      "Write(/site/img/**)",
+      "Write(/site/index.html)",
+      "Write(/.github/**)",
+      "Write(/tools/**)",
+      "Write(/CLAUDE.md)",
+      "Write(/.claude/**)"
+    ]
+  }
+}

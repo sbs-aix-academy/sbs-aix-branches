@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#F5F0E8"/>
+  <rect x="0" y="0" width="400" height="28" fill="#D04D0A"/>
+  <text x="12" y="19" font-family="Arial" font-size="12" fill="white" font-weight="bold">PowerPoint — 표 슬라이드 &amp; 차트 슬라이드</text>
+  <!-- PPT slide left: Table -->
+  <rect x="10" y="38" width="185" height="155" fill="white" stroke="#D04D0A" stroke-width="1.5" rx="3"/>
+  <rect x="10" y="38" width="185" height="18" fill="#D04D0A"/>
+  <text x="18" y="51" font-family="Arial" font-size="9" fill="white" font-weight="bold">표 슬라이드</text>
+  <!-- Table -->
+  <rect x="18" y="62" width="169" height="14" fill="#D04D0A"/>
+  <text x="24" y="73" font-family="Arial" font-size="8" fill="white" font-weight="bold">구분</text>
+  <text x="72" y="73" font-family="Arial" font-size="8" fill="white" font-weight="bold">1분기</text>
+  <text x="112" y="73" font-family="Arial" font-size="8" fill="white" font-weight="bold">2분기</text>
+  <text x="152" y="73" font-family="Arial" font-size="8" fill="white" font-weight="bold">합계</text>
+  <line x1="18" y1="76" x2="187" y2="76" stroke="#D0D0D0" stroke-width="0.5"/>
+  <text x="24" y="89" font-family="Arial" font-size="8" fill="#333">매출액</text>
+  <text x="72" y="89" font-family="Arial" font-size="8" fill="#333">450</text>
+  <text x="112" y="89" font-family="Arial" font-size="8" fill="#333">520</text>
+  <text x="152" y="89" font-family="Arial" font-size="8" fill="#D04D0A" font-weight="bold">970</text>
+  <line x1="18" y1="92" x2="187" y2="92" stroke="#EEE" stroke-width="0.5"/>
+  <text x="24" y="105" font-family="Arial" font-size="8" fill="#333">비용</text>
+  <text x="72" y="105" font-family="Arial" font-size="8" fill="#333">280</text>
+  <text x="112" y="105" font-family="Arial" font-size="8" fill="#333">310</text>
+  <text x="152" y="105" font-family="Arial" font-size="8" fill="#D04D0A" font-weight="bold">590</text>
+  <line x1="18" y1="108" x2="187" y2="108" stroke="#EEE" stroke-width="0.5"/>
+  <rect x="18" y="108" width="169" height="14" fill="#FFE8D6"/>
+  <text x="24" y="119" font-family="Arial" font-size="8" fill="#333" font-weight="bold">순이익</text>
+  <text x="72" y="119" font-family="Arial" font-size="8" fill="#333" font-weight="bold">170</text>
+  <text x="112" y="119" font-family="Arial" font-size="8" fill="#333" font-weight="bold">210</text>
+  <text x="152" y="119" font-family="Arial" font-size="8" fill="#D04D0A" font-weight="bold">380</text>
+  <!-- PPT slide right: Chart -->
+  <rect x="205" y="38" width="185" height="155" fill="white" stroke="#D04D0A" stroke-width="1.5" rx="3"/>
+  <rect x="205" y="38" width="185" height="18" fill="#D04D0A"/>
+  <text x="213" y="51" font-family="Arial" font-size="9" fill="white" font-weight="bold">차트 슬라이드 (도넛형)</text>
+  <!-- Donut chart -->
+  <circle cx="297" cy="118" r="48" fill="none" stroke="#D04D0A" stroke-width="20" stroke-dasharray="100 201" stroke-dashoffset="0" opacity="0.9"/>
+  <circle cx="297" cy="118" r="48" fill="none" stroke="#FF8C42" stroke-width="20" stroke-dasharray="60 201" stroke-dashoffset="-100"/>
+  <circle cx="297" cy="118" r="48" fill="none" stroke="#FFD700" stroke-width="20" stroke-dasharray="41 201" stroke-dashoffset="-160"/>
+  <text x="297" y="122" font-family="Arial" font-size="10" fill="#333" text-anchor="middle" font-weight="bold">50%</text>
+  <!-- Legend -->
+  <rect x="212" y="165" width="10" height="8" fill="#D04D0A"/>
+  <text x="226" y="172" font-family="Arial" font-size="7" fill="#555">1분기 50%</text>
+  <rect x="262" y="165" width="10" height="8" fill="#FF8C42"/>
+  <text x="276" y="172" font-family="Arial" font-size="7" fill="#555">2분기 30%</text>
+  <rect x="320" y="165" width="10" height="8" fill="#FFD700"/>
+  <text x="334" y="172" font-family="Arial" font-size="7" fill="#555">기타 20%</text>
+</svg>

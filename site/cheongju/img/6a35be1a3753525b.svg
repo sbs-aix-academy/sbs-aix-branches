@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+<rect width="300" height="220" fill="#1e1e1e"/>
+<!-- figma toolbar -->
+<rect x="0" y="0" width="300" height="30" fill="#2c2c2c"/>
+<circle cx="15" cy="15" r="5" fill="#F24E1E"/>
+<circle cx="30" cy="15" r="5" fill="#FF7262"/>
+<circle cx="45" cy="15" r="5" fill="#1ABCFE"/>
+<circle cx="60" cy="15" r="5" fill="#0ACF83"/>
+<text x="150" y="19" text-anchor="middle" fill="#aaa" font-size="8" font-family="sans-serif">project_main_v3.fig</text>
+<!-- left panel -->
+<rect x="0" y="30" width="70" height="190" fill="#252525"/>
+<text x="10" y="48" fill="#888" font-size="7" font-family="sans-serif">Pages</text>
+<rect x="5" y="52" width="60" height="14" fill="#5B3FCC" rx="3"/>
+<text x="35" y="62" text-anchor="middle" fill="#fff" font-size="7" font-family="sans-serif">🏠 Home</text>
+<rect x="5" y="70" width="60" height="14" fill="#333" rx="3"/>
+<text x="35" y="80" text-anchor="middle" fill="#aaa" font-size="7" font-family="sans-serif">📱 Mobile</text>
+<rect x="5" y="88" width="60" height="14" fill="#333" rx="3"/>
+<text x="35" y="98" text-anchor="middle" fill="#aaa" font-size="7" font-family="sans-serif">🔗 Flow</text>
+<!-- canvas -->
+<rect x="75" y="35" width="155" height="175" fill="#383838"/>
+<rect x="85" y="45" width="65" height="110" fill="#fff" rx="4"/>
+<rect x="85" y="45" width="65" height="18" fill="#5B3FCC" rx="4 4 0 0"/>
+<text x="117" y="57" text-anchor="middle" fill="#fff" font-size="7" font-family="sans-serif">Dashboard</text>
+<rect x="89" y="67" width="57" height="20" fill="#EEF2FA" rx="2"/>
+<rect x="89" y="91" width="25" height="25" fill="#e0e0e0" rx="2"/>
+<rect x="118" y="91" width="28" height="10" fill="#eee" rx="1"/>
+<rect x="118" y="104" width="20" height="8" fill="#eee" rx="1"/>
+<rect x="89" y="120" width="57" height="12" fill="#5B3FCC" rx="3"/>
+<rect x="160" y="45" width="62" height="110" fill="#fff" rx="4"/>
+<rect x="160" y="45" width="62" height="18" fill="#333" rx="4 4 0 0"/>
+<text x="191" y="57" text-anchor="middle" fill="#aaa" font-size="7" font-family="sans-serif">Search</text>
+<rect x="164" y="67" width="54" height="10" fill="#EEF2FA" rx="5"/>
+<rect x="164" y="81" width="54" height="14" fill="#f8f8f8" rx="2"/>
+<rect x="164" y="99" width="54" height="14" fill="#f8f8f8" rx="2"/>
+<rect x="164" y="117" width="54" height="14" fill="#f8f8f8" rx="2"/>
+<path d="M152 95 L158 95" stroke="#5B3FCC" stroke-width="1.5" marker-end="url(#a2)"/>
+<defs><marker id="a2" markerWidth="5" markerHeight="5" refX="2.5" refY="2.5" orient="auto"><path d="M0,0 L5,2.5 L0,5 Z" fill="#5B3FCC"/></marker></defs>
+<!-- right panel -->
+<rect x="235" y="30" width="65" height="190" fill="#252525"/>
+<text x="240" y="50" fill="#888" font-size="7" font-family="sans-serif">Design</text>
+<text x="240" y="64" fill="#aaa" font-size="7" font-family="sans-serif">W 375 H 812</text>
+<text x="240" y="78" fill="#888" font-size="7" font-family="sans-serif">Fill</text>
+<rect x="240" y="82" width="14" height="10" fill="#5B3FCC" rx="1"/>
+<text x="256" y="90" fill="#aaa" font-size="7" font-family="sans-serif">#5B3FCC</text>
+<text x="240" y="106" fill="#888" font-size="7" font-family="sans-serif">Stroke</text>
+<text x="240" y="120" fill="#888" font-size="7" font-family="sans-serif">Effects</text>
+<text x="240" y="134" fill="#888" font-size="7" font-family="sans-serif">Prototype</text>
+</svg>

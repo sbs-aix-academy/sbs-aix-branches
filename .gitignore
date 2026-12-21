@@ -1,0 +1,5 @@
+.내지점
+__pycache__/
+.wrangler/
+node_modules/
+.claude/settings.local.json

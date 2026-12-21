@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+<rect width="300" height="220" fill="#f1f5f9"/>
+<text x="150" y="15" text-anchor="middle" fill="#334155" font-size="9" font-family="sans-serif" font-weight="700">Design System — App Screens</text>
+<!-- 3 phone screens -->
+<!-- screen 1: Onboarding -->
+<rect x="12" y="22" width="80" height="140" fill="#fff" stroke="#e2e8f0" stroke-width="1" rx="8"/>
+<rect x="12" y="22" width="80" height="140" fill="none" stroke="#5B3FCC" stroke-width="1.5" rx="8"/>
+<rect x="22" y="30" width="60" height="55" fill="#EEF2FA" rx="4"/>
+<text x="52" y="62" text-anchor="middle" fill="#5B3FCC" font-size="24">👋</text>
+<text x="52" y="98" text-anchor="middle" fill="#334155" font-size="7" font-family="sans-serif" font-weight="700">Welcome!</text>
+<text x="52" y="110" text-anchor="middle" fill="#94a3b8" font-size="6" font-family="sans-serif">Get started with</text>
+<text x="52" y="120" text-anchor="middle" fill="#94a3b8" font-size="6" font-family="sans-serif">our new app.</text>
+<rect x="22" y="130" width="60" height="16" fill="#5B3FCC" rx="4"/>
+<text x="52" y="141" text-anchor="middle" fill="#fff" font-size="7" font-family="sans-serif">Let's Go →</text>
+<text x="52" y="170" text-anchor="middle" fill="#5B3FCC" font-size="8" font-family="sans-serif">Onboarding</text>
+<!-- screen 2: Dashboard -->
+<rect x="110" y="22" width="80" height="140" fill="#fff" stroke="#e2e8f0" stroke-width="1" rx="8"/>
+<rect x="115" y="28" width="70" height="14" fill="#5B3FCC" rx="3"/>
+<text x="150" y="37" text-anchor="middle" fill="#fff" font-size="7" font-family="sans-serif">WELCOME BACK</text>
+<rect x="115" y="46" width="34" height="28" fill="#EEF2FA" rx="3"/>
+<rect x="153" y="46" width="34" height="28" fill="#EEF2FA" rx="3"/>
+<text x="132" y="64" text-anchor="middle" fill="#5B3FCC" font-size="18">📊</text>
+<text x="170" y="64" text-anchor="middle" fill="#5B3FCC" font-size="18">💡</text>
+<rect x="115" y="78" width="70" height="28" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.5" rx="3"/>
+<text x="150" y="92" text-anchor="middle" fill="#334155" font-size="7" font-family="sans-serif" font-weight="700">Progress 72%</text>
+<rect x="115" y="94" width="50" height="5" fill="#5B3FCC" rx="2"/>
+<rect x="115" y="110" width="70" height="14" fill="#00d4aa" rx="3"/>
+<text x="150" y="120" text-anchor="middle" fill="#fff" font-size="7" font-family="sans-serif">View Details</text>
+<text x="150" y="170" text-anchor="middle" fill="#5B3FCC" font-size="8" font-family="sans-serif">Dashboard</text>
+<!-- screen 3: Profile -->
+<rect x="208" y="22" width="80" height="140" fill="#fff" stroke="#e2e8f0" stroke-width="1" rx="8"/>
+<circle cx="248" cy="55" r="18" fill="#EEF2FA"/>
+<text x="248" y="61" text-anchor="middle" fill="#5B3FCC" font-size="18">👤</text>
+<text x="248" y="83" text-anchor="middle" fill="#334155" font-size="8" font-family="sans-serif" font-weight="700">John Doe</text>
+<text x="248" y="94" text-anchor="middle" fill="#94a3b8" font-size="6" font-family="sans-serif">john@example.com</text>
+<rect x="215" y="100" width="66" height="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.5" rx="2"/>
+<text x="248" y="109" text-anchor="middle" fill="#555" font-size="7" font-family="sans-serif">Settings</text>
+<rect x="215" y="115" width="66" height="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.5" rx="2"/>
+<text x="248" y="124" text-anchor="middle" fill="#555" font-size="7" font-family="sans-serif">Notifications</text>
+<rect x="215" y="130" width="66" height="11" fill="#EEF2FA" rx="2"/>
+<text x="248" y="139" text-anchor="middle" fill="#e74c3c" font-size="7" font-family="sans-serif">Sign Out</text>
+<text x="248" y="170" text-anchor="middle" fill="#5B3FCC" font-size="8" font-family="sans-serif">Profile</text>
+<!-- design tokens reference -->
+<rect x="12" y="175" width="276" height="38" fill="#fff" stroke="#e2e8f0" stroke-width="1" rx="4"/>
+<text x="22" y="187" fill="#334155" font-size="7" font-family="sans-serif" font-weight="700">Design Tokens Applied</text>
+<circle cx="30" cy="202" r="6" fill="#5B3FCC"/>
+<text x="40" y="206" fill="#666" font-size="6" font-family="sans-serif">Primary Color</text>
+<circle cx="100" cy="202" r="6" fill="#00d4aa"/>
+<text x="110" y="206" fill="#666" font-size="6" font-family="sans-serif">Accent</text>
+<circle cx="165" cy="202" r="6" fill="#EEF2FA" stroke="#ddd" stroke-width="0.5"/>
+<text x="175" y="206" fill="#666" font-size="6" font-family="sans-serif">Background</text>
+<text x="230" y="206" fill="#5B3FCC" font-size="7" font-family="sans-serif">Noto Sans KR 14px</text>
+</svg>

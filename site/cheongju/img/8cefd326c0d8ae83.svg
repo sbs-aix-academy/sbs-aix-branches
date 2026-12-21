@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#F5F7FA"/>
+  <rect x="0" y="0" width="400" height="28" fill="#2E4057"/>
+  <text x="12" y="19" font-family="Arial" font-size="12" fill="white" font-weight="bold">분개 · 전표입력 — 일반전표 / 매입매출전표</text>
+  <!-- Journal entry left -->
+  <rect x="10" y="36" width="185" height="210" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="10" y="36" width="185" height="16" fill="#2E4057"/>
+  <text x="16" y="48" font-family="Arial" font-size="9" fill="white" font-weight="bold">일반전표 입력</text>
+  <!-- T-account -->
+  <rect x="16" y="58" width="174" height="14" fill="#E8F0FB"/>
+  <text x="55" y="69" font-family="Arial" font-size="8" fill="#333" font-weight="bold">차변 (Dr)</text>
+  <text x="135" y="69" font-family="Arial" font-size="8" fill="#C74B00" font-weight="bold">대변 (Cr)</text>
+  <line x1="100" y1="58" x2="100" y2="200" stroke="#DDD" stroke-width="0.5"/>
+  <!-- Entry 1 -->
+  <text x="16" y="84" font-family="Arial" font-size="8" fill="#555">[예시1] 상품 매입(현금)</text>
+  <text x="16" y="97" font-family="Arial" font-size="8" fill="#2E4057">상품 100,000</text>
+  <text x="105" y="97" font-family="Arial" font-size="8" fill="#C74B00">현금 100,000</text>
+  <line x1="16" y1="103" x2="188" y2="103" stroke="#EEE" stroke-width="0.5"/>
+  <!-- Entry 2 -->
+  <text x="16" y="116" font-family="Arial" font-size="8" fill="#555">[예시2] 외상매출금 회수</text>
+  <text x="16" y="129" font-family="Arial" font-size="8" fill="#2E4057">현금 200,000</text>
+  <text x="105" y="129" font-family="Arial" font-size="8" fill="#C74B00">매출채권 200,000</text>
+  <line x1="16" y1="135" x2="188" y2="135" stroke="#EEE" stroke-width="0.5"/>
+  <!-- Entry 3 -->
+  <text x="16" y="148" font-family="Arial" font-size="8" fill="#555">[예시3] 급여 지급</text>
+  <text x="16" y="161" font-family="Arial" font-size="8" fill="#2E4057">급여 500,000</text>
+  <text x="105" y="161" font-family="Arial" font-size="8" fill="#C74B00">보통예금 500,000</text>
+  <line x1="16" y1="167" x2="188" y2="167" stroke="#EEE" stroke-width="0.5"/>
+  <!-- Decision rule -->
+  <rect x="16" y="175" width="174" height="40" fill="#EFF3FB" rx="2"/>
+  <text x="22" y="188" font-family="Arial" font-size="8" fill="#2E4057" font-weight="bold">분개 원칙</text>
+  <text x="22" y="201" font-family="Arial" font-size="7" fill="#555">자산↑ 부채↓ 비용↑ → 차변</text>
+  <text x="22" y="212" font-family="Arial" font-size="7" fill="#555">자산↓ 부채↑ 수익↑ → 대변</text>
+  <!-- Sales/Purchase voucher right -->
+  <rect x="205" y="36" width="185" height="210" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="205" y="36" width="185" height="16" fill="#ED7D31"/>
+  <text x="211" y="48" font-family="Arial" font-size="9" fill="white" font-weight="bold">매입매출전표 입력</text>
+  <!-- VAT types -->
+  <rect x="211" y="58" width="173" height="14" fill="#FFE0CC"/>
+  <text x="217" y="69" font-family="Arial" font-size="8" fill="#333" font-weight="bold">유형 코드  구분</text>
+  <line x1="211" y1="72" x2="384" y2="72" stroke="#EEE" stroke-width="0.5"/>
+  <text x="217" y="84" font-family="Arial" font-size="8" fill="#333">11  과세매출  세금계산서</text>
+  <line x1="211" y1="88" x2="384" y2="88" stroke="#EEE" stroke-width="0.5"/>
+  <text x="217" y="100" font-family="Arial" font-size="8" fill="#333">12  영세율매출  0%</text>
+  <line x1="211" y1="104" x2="384" y2="104" stroke="#EEE" stroke-width="0.5"/>
+  <text x="217" y="116" font-family="Arial" font-size="8" fill="#333">51  과세매입  세금계산서</text>
+  <line x1="211" y1="120" x2="384" y2="120" stroke="#EEE" stroke-width="0.5"/>
+  <text x="217" y="132" font-family="Arial" font-size="8" fill="#333">54  불공제  공제불가</text>
+  <line x1="211" y1="136" x2="384" y2="136" stroke="#EEE" stroke-width="0.5"/>
+  <text x="217" y="148" font-family="Arial" font-size="8" fill="#333">61  현금영수증매출</text>
+  <!-- Closing entry -->
+  <rect x="211" y="160" width="174" height="70" fill="#FFF3CD" rx="2" stroke="#D0D0D0" stroke-width="1"/>
+  <text x="217" y="173" font-family="Arial" font-size="8" fill="#856404" font-weight="bold">결산수정분개</text>
+  <text x="217" y="186" font-family="Arial" font-size="7" fill="#555">감가상각: 감가상각비 / 감가상각누계액</text>
+  <text x="217" y="198" font-family="Arial" font-size="7" fill="#555">대손상각: 대손상각비 / 대손충당금</text>
+  <text x="217" y="210" font-family="Arial" font-size="7" fill="#555">선급비용: 선급비용 / 보험료</text>
+  <text x="217" y="222" font-family="Arial" font-size="7" fill="#555">미지급비용: 이자비용 / 미지급이자</text>
+</svg>

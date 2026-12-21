@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+<rect width="300" height="220" fill="#fff"/>
+<text x="150" y="16" text-anchor="middle" fill="#222" font-size="10" font-family="sans-serif" font-weight="700">Visual Hierarchy — Before &amp; After</text>
+<!-- before -->
+<rect x="12" y="22" width="125" height="190" fill="#f8f8f8" stroke="#eee" stroke-width="1" rx="4"/>
+<text x="74" y="36" text-anchor="middle" fill="#999" font-size="8" font-family="sans-serif">BEFORE</text>
+<rect x="18" y="42" width="113" height="8" fill="#ddd" rx="2"/>
+<rect x="18" y="54" width="90" height="8" fill="#ddd" rx="2"/>
+<rect x="18" y="66" width="113" height="8" fill="#ddd" rx="2"/>
+<rect x="18" y="78" width="113" height="25" fill="#e8e8e8" rx="2"/>
+<rect x="18" y="107" width="113" height="8" fill="#ddd" rx="2"/>
+<rect x="18" y="119" width="70" height="8" fill="#ddd" rx="2"/>
+<rect x="18" y="131" width="113" height="20" fill="#bbb" rx="2"/>
+<text x="74" y="144" text-anchor="middle" fill="#fff" font-size="7" font-family="sans-serif">CTA Button</text>
+<text x="74" y="165" text-anchor="middle" fill="#cc0000" font-size="7" font-family="sans-serif">⚠ No visual hierarchy</text>
+<text x="74" y="178" text-anchor="middle" fill="#cc0000" font-size="7" font-family="sans-serif">⚠ Equal visual weight</text>
+<text x="74" y="191" text-anchor="middle" fill="#cc0000" font-size="7" font-family="sans-serif">⚠ CTA not prominent</text>
+<!-- arrow -->
+<text x="150" y="115" text-anchor="middle" fill="#5B3FCC" font-size="18">→</text>
+<!-- after -->
+<rect x="163" y="22" width="125" height="190" fill="#f8f8f8" stroke="#5B3FCC" stroke-width="1.5" rx="4"/>
+<text x="225" y="36" text-anchor="middle" fill="#5B3FCC" font-size="8" font-family="sans-serif">AFTER</text>
+<rect x="169" y="42" width="113" height="16" fill="#5B3FCC" rx="2"/>
+<text x="225" y="53" text-anchor="middle" fill="#fff" font-size="9" font-family="sans-serif" font-weight="700">Hero Title H1</text>
+<rect x="169" y="62" width="80" height="8" fill="#9B8EE8" rx="2"/>
+<rect x="169" y="74" width="113" height="20" fill="#EEF2FA" stroke="#ddd" stroke-width="0.5" rx="2"/>
+<rect x="169" y="98" width="60" height="6" fill="#ccc" rx="2"/>
+<rect x="169" y="108" width="113" height="6" fill="#eee" rx="2"/>
+<rect x="169" y="118" width="90" height="6" fill="#eee" rx="2"/>
+<rect x="169" y="130" width="113" height="24" fill="#5B3FCC" rx="6"/>
+<text x="225" y="145" text-anchor="middle" fill="#fff" font-size="9" font-family="sans-serif" font-weight="700">✓ Start Free →</text>
+<text x="225" y="168" text-anchor="middle" fill="#27ae60" font-size="7" font-family="sans-serif">✓ Clear heading hierarchy</text>
+<text x="225" y="181" text-anchor="middle" fill="#27ae60" font-size="7" font-family="sans-serif">✓ CTA stands out</text>
+<text x="225" y="194" text-anchor="middle" fill="#27ae60" font-size="7" font-family="sans-serif">✓ Whitespace guides eye</text>
+</svg>

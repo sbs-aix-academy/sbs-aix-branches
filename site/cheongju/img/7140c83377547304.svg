@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#2B579A"/>
+  <rect x="0" y="0" width="400" height="30" fill="#1B3A6B"/>
+  <text x="12" y="21" font-family="Arial" font-size="13" fill="white" font-weight="bold">Microsoft Word</text>
+  <rect x="0" y="38" width="400" height="22" fill="#2B579A"/>
+  <text x="8" y="53" font-family="Arial" font-size="9" fill="white">홈  삽입  디자인  레이아웃  참조  편지  검토  보기</text>
+  <!-- Document area -->
+  <rect x="30" y="68" width="340" height="170" fill="white" rx="2"/>
+  <!-- Header style -->
+  <rect x="30" y="68" width="340" height="22" fill="#F0F4FA" stroke="#D0D0D0" stroke-width="0.5"/>
+  <text x="40" y="83" font-family="Arial" font-size="11" fill="#2B579A" font-weight="bold">제목 스타일 1</text>
+  <rect x="330" y="72" width="35" height="12" fill="#2B579A" rx="2"/>
+  <text x="340" y="82" font-family="Arial" font-size="8" fill="white">제목1</text>
+  <!-- Content -->
+  <text x="40" y="105" font-family="Arial" font-size="9" fill="#333" font-weight="bold">■ 1. 문서 개요 및 목적</text>
+  <text x="40" y="120" font-family="Arial" font-size="8" fill="#555">본 문서는 스타일 지정 및 서식 설정을 위한 예제입니다.</text>
+  <text x="40" y="133" font-family="Arial" font-size="8" fill="#555">단락 서식을 통해 전문적인 문서를 작성합니다.</text>
+  <line x1="40" y1="140" x2="360" y2="140" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="40" y="155" font-family="Arial" font-size="9" fill="#333" font-weight="bold">■ 2. 표 삽입</text>
+  <!-- Mini table -->
+  <rect x="40" y="160" width="300" height="50" fill="white" stroke="#2B579A" stroke-width="1"/>
+  <rect x="40" y="160" width="300" height="14" fill="#2B579A"/>
+  <text x="48" y="171" font-family="Arial" font-size="8" fill="white" font-weight="bold">항목</text>
+  <text x="148" y="171" font-family="Arial" font-size="8" fill="white" font-weight="bold">내용</text>
+  <text x="248" y="171" font-family="Arial" font-size="8" fill="white" font-weight="bold">비고</text>
+  <line x1="140" y1="160" x2="140" y2="210" stroke="#2B579A" stroke-width="0.5"/>
+  <line x1="240" y1="160" x2="240" y2="210" stroke="#2B579A" stroke-width="0.5"/>
+  <text x="48" y="187" font-family="Arial" font-size="8" fill="#333">소속</text>
+  <text x="148" y="187" font-family="Arial" font-size="8" fill="#333">SBS아카데미</text>
+  <text x="48" y="202" font-family="Arial" font-size="8" fill="#333">과정</text>
+  <text x="148" y="202" font-family="Arial" font-size="8" fill="#333">자격증반</text>
+</svg>

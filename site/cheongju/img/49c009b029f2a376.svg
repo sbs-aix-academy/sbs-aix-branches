@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#EFF3FB"/>
+  <rect x="0" y="0" width="400" height="28" fill="#1B3A6B"/>
+  <text x="12" y="19" font-family="Arial" font-size="12" fill="white" font-weight="bold">Access — 쿼리 작성 &amp; 처리 기능 구현</text>
+  <rect x="10" y="36" width="380" height="100" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="10" y="36" width="380" height="16" fill="#2B579A"/>
+  <text x="16" y="48" font-family="Arial" font-size="9" fill="white" font-weight="bold">선택 쿼리 — 디자인 보기</text>
+  <rect x="20" y="58" width="100" height="65" fill="#EFF3FB" stroke="#2B579A" stroke-width="1" rx="2"/>
+  <rect x="20" y="58" width="100" height="14" fill="#2B579A"/>
+  <text x="28" y="69" font-family="Arial" font-size="8" fill="white" font-weight="bold">회원정보</text>
+  <text x="28" y="83" font-family="Arial" font-size="8" fill="#333">☑ 회원번호</text>
+  <text x="28" y="95" font-family="Arial" font-size="8" fill="#333">☑ 이름</text>
+  <text x="28" y="107" font-family="Arial" font-size="8" fill="#333">☑ 점수</text>
+  <line x1="120" y1="85" x2="140" y2="85" stroke="#2B579A" stroke-width="1.5"/>
+  <text x="126" y="82" font-family="Arial" font-size="8" fill="#2B579A">1:N</text>
+  <rect x="140" y="58" width="100" height="65" fill="#EFF3FB" stroke="#2B579A" stroke-width="1" rx="2"/>
+  <rect x="140" y="58" width="100" height="14" fill="#2B579A"/>
+  <text x="148" y="69" font-family="Arial" font-size="8" fill="white" font-weight="bold">주문정보</text>
+  <text x="148" y="83" font-family="Arial" font-size="8" fill="#333">☑ 주문번호</text>
+  <text x="148" y="95" font-family="Arial" font-size="8" fill="#333">☑ 주문일자</text>
+  <text x="148" y="107" font-family="Arial" font-size="8" fill="#333">□ 금액</text>
+  <rect x="10" y="142" width="380" height="78" fill="#1E1E1E" stroke="#2B579A" stroke-width="1" rx="2"/>
+  <rect x="10" y="142" width="380" height="16" fill="#2B579A"/>
+  <text x="16" y="154" font-family="Arial" font-size="9" fill="white" font-weight="bold">SQL 보기</text>
+  <text x="16" y="172" font-family="Courier New" font-size="9" fill="#569CD6">SELECT</text>
+  <text x="62" y="172" font-family="Courier New" font-size="9" fill="#9CDCFE"> 회원정보.이름, 회원정보.점수, 주문정보.주문일자</text>
+  <text x="16" y="186" font-family="Courier New" font-size="9" fill="#569CD6">FROM</text>
+  <text x="52" y="186" font-family="Courier New" font-size="9" fill="#9CDCFE"> 회원정보</text>
+  <text x="118" y="186" font-family="Courier New" font-size="9" fill="#569CD6"> INNER JOIN </text>
+  <text x="208" y="186" font-family="Courier New" font-size="9" fill="#9CDCFE">주문정보</text>
+  <text x="16" y="200" font-family="Courier New" font-size="9" fill="#569CD6">WHERE</text>
+  <text x="64" y="200" font-family="Courier New" font-size="9" fill="#CE9178"> 회원정보.점수 &gt;= 80</text>
+  <text x="174" y="200" font-family="Courier New" font-size="9" fill="#569CD6"> AND</text>
+  <text x="204" y="200" font-family="Courier New" font-size="9" fill="#CE9178"> 주문정보.주문일자 = #2025-01-15#</text>
+</svg>

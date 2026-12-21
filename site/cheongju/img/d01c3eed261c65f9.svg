@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+<rect width="300" height="220" fill="#0f0f23"/>
+<!-- before -->
+<rect x="15" y="15" width="120" height="190" fill="#1a1a2e" rx="8"/>
+<text x="75" y="35" text-anchor="middle" fill="#888" font-size="8" font-family="sans-serif">BEFORE</text>
+<rect x="22" y="42" width="106" height="25" fill="#222" rx="3"/>
+<rect x="22" y="72" width="106" height="40" fill="#222" rx="3"/>
+<rect x="22" y="74" width="50" height="14" fill="#333"/>
+<rect x="22" y="92" width="70" height="10" fill="#333"/>
+<rect x="22" y="118" width="106" height="15" fill="#5B3FCC"/>
+<rect x="22" y="138" width="50" height="25" fill="#222" rx="3"/>
+<rect x="78" y="138" width="50" height="25" fill="#222" rx="3"/>
+<rect x="22" y="168" width="106" height="25" fill="#222" rx="3"/>
+<!-- arrow -->
+<text x="150" y="115" text-anchor="middle" fill="#5B3FCC" font-size="16">→</text>
+<!-- after -->
+<rect x="165" y="15" width="120" height="190" fill="#1a1a2e" rx="8"/>
+<text x="225" y="35" text-anchor="middle" fill="#00d4aa" font-size="8" font-family="sans-serif">AFTER — REDESIGN</text>
+<rect x="172" y="42" width="106" height="25" fill="#2d2d4e" rx="6"/>
+<text x="202" y="57" fill="#ccc" font-size="8" font-family="sans-serif">🔍 Search...</text>
+<rect x="172" y="72" width="106" height="50" fill="#2d2d4e" rx="6"/>
+<rect x="178" y="78" width="45" height="30" fill="#5B3FCC" rx="4"/>
+<rect x="228" y="80" width="44" height="8" fill="#555" rx="2"/>
+<rect x="228" y="92" width="34" height="6" fill="#444" rx="2"/>
+<rect x="172" y="128" width="106" height="16" fill="#5B3FCC" rx="4"/>
+<text x="225" y="139" text-anchor="middle" fill="#fff" font-size="8" font-family="sans-serif">Get Started →</text>
+<rect x="172" y="150" width="50" height="26" fill="#2d2d4e" rx="6"/>
+<rect x="228" y="150" width="50" height="26" fill="#00d4aa" rx="6"/>
+<text x="253" y="165" text-anchor="middle" fill="#fff" font-size="8" font-family="sans-serif">Save</text>
+</svg>

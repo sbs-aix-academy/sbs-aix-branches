@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+<rect width="300" height="220" fill="#0f172a"/>
+<!-- header -->
+<rect x="0" y="0" width="300" height="40" fill="#1e293b"/>
+<text x="150" y="25" text-anchor="middle" fill="#f8fafc" font-size="12" font-family="sans-serif" font-weight="700">Food Delivery App</text>
+<!-- main content -->
+<rect x="15" y="50" width="270" height="110" fill="#1e293b" rx="8"/>
+<circle cx="55" cy="95" r="28" fill="#5B3FCC"/>
+<text x="55" y="101" text-anchor="middle" fill="#fff" font-size="22">🍕</text>
+<text x="110" y="75" fill="#f8fafc" font-size="12" font-family="sans-serif" font-weight="700">Find Restaurant</text>
+<text x="110" y="90" fill="#f8fafc" font-size="10" font-family="sans-serif">near you</text>
+<rect x="110" y="100" width="80" height="20" fill="#5B3FCC" rx="4"/>
+<text x="150" y="113" text-anchor="middle" fill="#fff" font-size="8" font-family="sans-serif">Order Now →</text>
+<!-- second card -->
+<rect x="15" y="168" width="128" height="44" fill="#1e293b" rx="6"/>
+<text x="29" y="183" fill="#f8fafc" font-size="9" font-family="sans-serif">Under Your</text>
+<text x="29" y="196" fill="#f8fafc" font-size="9" font-family="sans-serif">Favourite Food</text>
+<!-- third card -->
+<rect x="157" y="168" width="128" height="44" fill="#1e293b" rx="6"/>
+<text x="171" y="183" fill="#f8fafc" font-size="9" font-family="sans-serif">Fast Delivery</text>
+<text x="171" y="196" fill="#94a3b8" font-size="8" font-family="sans-serif">30 min guarantee</text>
+</svg>

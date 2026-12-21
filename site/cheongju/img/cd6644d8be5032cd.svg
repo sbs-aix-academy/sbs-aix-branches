@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#F0F4FA"/>
+  <rect x="0" y="0" width="400" height="28" fill="#2B579A"/>
+  <text x="12" y="19" font-family="Arial" font-size="12" fill="white" font-weight="bold">Word — 스타일 지정 &amp; 목차 슬라이드</text>
+  <!-- Styles panel -->
+  <rect x="10" y="38" width="120" height="200" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="10" y="38" width="120" height="16" fill="#2B579A"/>
+  <text x="16" y="50" font-family="Arial" font-size="9" fill="white" font-weight="bold">스타일 창</text>
+  <rect x="15" y="60" width="110" height="16" fill="#DDEEFF" rx="2"/>
+  <text x="20" y="72" font-family="Arial" font-size="10" fill="#2B579A" font-weight="bold">제목 1</text>
+  <rect x="15" y="80" width="110" height="14" fill="white"/>
+  <text x="20" y="91" font-family="Arial" font-size="9" fill="#555">제목 2</text>
+  <rect x="15" y="96" width="110" height="14" fill="white"/>
+  <text x="20" y="107" font-family="Arial" font-size="8" fill="#555">제목 3</text>
+  <rect x="15" y="112" width="110" height="14" fill="white"/>
+  <text x="20" y="123" font-family="Arial" font-size="8" fill="#777">본문</text>
+  <rect x="15" y="128" width="110" height="14" fill="white"/>
+  <text x="20" y="139" font-family="Arial" font-size="7" fill="#777">강조</text>
+  <!-- Document preview -->
+  <rect x="142" y="38" width="248" height="200" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="152" y="48" width="228" height="12" fill="#2B579A" rx="1"/>
+  <text x="157" y="58" font-family="Arial" font-size="9" fill="white" font-weight="bold">보고서 제목</text>
+  <line x1="152" y1="68" x2="370" y2="68" stroke="#2B579A" stroke-width="1.5"/>
+  <text x="152" y="82" font-family="Arial" font-size="9" fill="#2B579A" font-weight="bold">1. 개요</text>
+  <text x="152" y="95" font-family="Arial" font-size="8" fill="#555">본 보고서는 관련 내용을 정리한 문서입니다.</text>
+  <text x="152" y="107" font-family="Arial" font-size="8" fill="#555">서식 지정을 통해 가독성을 높입니다.</text>
+  <text x="152" y="124" font-family="Arial" font-size="9" fill="#2B579A" font-weight="bold">2. 주요 내용</text>
+  <!-- Footnote indicator -->
+  <text x="152" y="140" font-family="Arial" font-size="8" fill="#555">ITQ 시험 준비 내용¹</text>
+  <line x1="152" y1="185" x2="280" y2="185" stroke="#D0D0D0" stroke-width="0.5"/>
+  <text x="152" y="198" font-family="Arial" font-size="7" fill="#777">¹ 각주: Word 문서 작성 시험 범위 참조</text>
+  <text x="152" y="210" font-family="Arial" font-size="7" fill="#777">   머리글·바닥글 설정, 워드아트 활용 포함</text>
+  <!-- Page number -->
+  <text x="340" y="228" font-family="Arial" font-size="8" fill="#777">- 1 -</text>
+</svg>

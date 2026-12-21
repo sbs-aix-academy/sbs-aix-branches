@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#EFF3FB"/>
+  <rect x="0" y="0" width="400" height="28" fill="#2E4057"/>
+  <text x="12" y="19" font-family="Arial" font-size="12" fill="white" font-weight="bold">최종 마무리 — 사원등록·급여·연말정산 종합실습</text>
+
+  <!-- 실기 유형 5개 정리 -->
+  <rect x="10" y="36" width="380" height="155" fill="white" stroke="#D0D0D0" stroke-width="1" rx="3"/>
+  <rect x="10" y="36" width="380" height="18" fill="#2E4057"/>
+  <text x="200" y="49" font-family="Arial" font-size="10" fill="white" text-anchor="middle" font-weight="bold">전산세무 2급 실기 유형 총정리</text>
+
+  <!-- 5 type cards -->
+  <rect x="18" y="60" width="68" height="120" fill="#DDEEFF" rx="3"/>
+  <text x="52" y="76" font-family="Arial" font-size="8" fill="#2B579A" text-anchor="middle" font-weight="bold">유형 1</text>
+  <text x="52" y="90" font-family="Arial" font-size="8" fill="#2B579A" text-anchor="middle" font-weight="bold">일반전표</text>
+  <text x="52" y="103" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">입력</text>
+  <text x="52" y="116" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">분개입력</text>
+  <text x="52" y="129" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">18점</text>
+  <text x="52" y="172" font-family="Arial" font-size="8" fill="#2B579A" text-anchor="middle" font-weight="bold">3×6문제</text>
+
+  <rect x="93" y="60" width="68" height="120" fill="#FFE0CC" rx="3"/>
+  <text x="127" y="76" font-family="Arial" font-size="8" fill="#C74B00" text-anchor="middle" font-weight="bold">유형 2</text>
+  <text x="127" y="90" font-family="Arial" font-size="8" fill="#C74B00" text-anchor="middle" font-weight="bold">매입매출</text>
+  <text x="127" y="103" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">전표입력</text>
+  <text x="127" y="116" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">부가세유형</text>
+  <text x="127" y="129" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">12점</text>
+  <text x="127" y="172" font-family="Arial" font-size="8" fill="#C74B00" text-anchor="middle" font-weight="bold">3×4문제</text>
+
+  <rect x="168" y="60" width="68" height="120" fill="#E2F0D9" rx="3"/>
+  <text x="202" y="76" font-family="Arial" font-size="8" fill="#217346" text-anchor="middle" font-weight="bold">유형 3</text>
+  <text x="202" y="90" font-family="Arial" font-size="8" fill="#217346" text-anchor="middle" font-weight="bold">부가세</text>
+  <text x="202" y="103" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">신고서</text>
+  <text x="202" y="116" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">부속서류</text>
+  <text x="202" y="129" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">15점</text>
+  <text x="202" y="172" font-family="Arial" font-size="8" fill="#217346" text-anchor="middle" font-weight="bold">3×5문제</text>
+
+  <rect x="243" y="60" width="68" height="120" fill="#FFF3CD" rx="3"/>
+  <text x="277" y="76" font-family="Arial" font-size="8" fill="#856404" text-anchor="middle" font-weight="bold">유형 4</text>
+  <text x="277" y="90" font-family="Arial" font-size="8" fill="#856404" text-anchor="middle" font-weight="bold">결산자료</text>
+  <text x="277" y="103" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">입력</text>
+  <text x="277" y="116" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">오류수정</text>
+  <text x="277" y="129" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">15점</text>
+  <text x="277" y="172" font-family="Arial" font-size="8" fill="#856404" text-anchor="middle" font-weight="bold">3×5문제</text>
+
+  <rect x="318" y="60" width="68" height="120" fill="#E8E8FF" rx="3"/>
+  <text x="352" y="76" font-family="Arial" font-size="8" fill="#5555AA" text-anchor="middle" font-weight="bold">유형 5</text>
+  <text x="352" y="90" font-family="Arial" font-size="8" fill="#5555AA" text-anchor="middle" font-weight="bold">사원등록</text>
+  <text x="352" y="103" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">급여입력</text>
+  <text x="352" y="116" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">연말정산</text>
+  <text x="352" y="129" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">10점</text>
+  <text x="352" y="172" font-family="Arial" font-size="8" fill="#5555AA" text-anchor="middle" font-weight="bold">★최종실습</text>
+
+  <!-- 합격 기준 -->
+  <rect x="10" y="200" width="380" height="24" fill="#2E4057" rx="3"/>
+  <text x="200" y="216" font-family="Arial" font-size="10" fill="white" text-anchor="middle" font-weight="bold">합격: 이론(30점) + 실기(70점) = 총 70점 이상</text>
+
+  <!-- 풀이 순서 -->
+  <rect x="10" y="232" width="380" height="20" fill="#FFF3CD" rx="3"/>
+  <text x="18" y="246" font-family="Arial" font-size="8" fill="#856404" font-weight="bold">📚 풀이순서: 조회→자산→매입매출→결산→전표수정→원가→회계원리→부가세</text>
+</svg>

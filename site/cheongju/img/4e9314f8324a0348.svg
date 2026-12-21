@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+<rect width="300" height="220" fill="#fff"/>
+<text x="150" y="18" text-anchor="middle" fill="#222" font-size="11" font-family="sans-serif" font-weight="700">User Journey Map</text>
+<!-- stage headers -->
+<rect x="10" y="25" width="53" height="16" fill="#5B3FCC" rx="2"/>
+<text x="36" y="36" text-anchor="middle" fill="#fff" font-size="7" font-family="sans-serif">Awareness</text>
+<rect x="67" y="25" width="53" height="16" fill="#5B3FCC" rx="2"/>
+<text x="93" y="36" text-anchor="middle" fill="#fff" font-size="7" font-family="sans-serif">Consider</text>
+<rect x="124" y="25" width="53" height="16" fill="#5B3FCC" rx="2"/>
+<text x="150" y="36" text-anchor="middle" fill="#fff" font-size="7" font-family="sans-serif">Purchase</text>
+<rect x="181" y="25" width="53" height="16" fill="#5B3FCC" rx="2"/>
+<text x="207" y="36" text-anchor="middle" fill="#fff" font-size="7" font-family="sans-serif">Use</text>
+<rect x="238" y="25" width="52" height="16" fill="#5B3FCC" rx="2"/>
+<text x="264" y="36" text-anchor="middle" fill="#fff" font-size="7" font-family="sans-serif">Advocate</text>
+<!-- emotion curve -->
+<polyline points="36,130 93,100 150,115 207,80 264,65" fill="none" stroke="#5B3FCC" stroke-width="2.5"/>
+<circle cx="36" cy="130" r="4" fill="#5B3FCC"/>
+<circle cx="93" cy="100" r="4" fill="#5B3FCC"/>
+<circle cx="150" cy="115" r="4" fill="#5B3FCC"/>
+<circle cx="207" cy="80" r="4" fill="#5B3FCC"/>
+<circle cx="264" cy="65" r="4" fill="#5B3FCC"/>
+<!-- emotion labels -->
+<text x="36" y="144" text-anchor="middle" fill="#888" font-size="7" font-family="sans-serif">😐</text>
+<text x="93" y="114" text-anchor="middle" fill="#888" font-size="7" font-family="sans-serif">🤔</text>
+<text x="150" y="129" text-anchor="middle" fill="#888" font-size="7" font-family="sans-serif">😊</text>
+<text x="207" y="94" text-anchor="middle" fill="#888" font-size="7" font-family="sans-serif">😄</text>
+<text x="264" y="79" text-anchor="middle" fill="#888" font-size="7" font-family="sans-serif">😍</text>
+<!-- axis -->
+<line x1="10" y1="150" x2="290" y2="150" stroke="#eee" stroke-width="1"/>
+<text x="5" y="153" fill="#aaa" font-size="7" font-family="sans-serif">😐</text>
+<text x="5" y="70" fill="#aaa" font-size="7" font-family="sans-serif">😄</text>
+<!-- touchpoints -->
+<text x="150" y="168" text-anchor="middle" fill="#555" font-size="8" font-family="sans-serif" font-weight="700">Touchpoints &amp; Pain Points</text>
+<rect x="10" y="175" width="53" height="35" fill="#f9f9f9" stroke="#ddd" stroke-width="0.5" rx="2"/>
+<text x="36" y="186" text-anchor="middle" fill="#666" font-size="6" font-family="sans-serif">SNS Ad</text>
+<text x="36" y="197" text-anchor="middle" fill="#e74c3c" font-size="6" font-family="sans-serif">⚠ Ad unclear</text>
+<rect x="67" y="175" width="53" height="35" fill="#f9f9f9" stroke="#ddd" stroke-width="0.5" rx="2"/>
+<text x="93" y="186" text-anchor="middle" fill="#666" font-size="6" font-family="sans-serif">Website</text>
+<text x="93" y="197" text-anchor="middle" fill="#3498db" font-size="6" font-family="sans-serif">✓ Good nav</text>
+<rect x="124" y="175" width="53" height="35" fill="#f9f9f9" stroke="#ddd" stroke-width="0.5" rx="2"/>
+<text x="150" y="186" text-anchor="middle" fill="#666" font-size="6" font-family="sans-serif">Checkout</text>
+<text x="150" y="197" text-anchor="middle" fill="#e74c3c" font-size="6" font-family="sans-serif">⚠ Too long</text>
+<rect x="181" y="175" width="53" height="35" fill="#f9f9f9" stroke="#ddd" stroke-width="0.5" rx="2"/>
+<text x="207" y="186" text-anchor="middle" fill="#666" font-size="6" font-family="sans-serif">App</text>
+<text x="207" y="197" text-anchor="middle" fill="#3498db" font-size="6" font-family="sans-serif">✓ Smooth</text>
+<rect x="238" y="175" width="52" height="35" fill="#f9f9f9" stroke="#ddd" stroke-width="0.5" rx="2"/>
+<text x="264" y="186" text-anchor="middle" fill="#666" font-size="6" font-family="sans-serif">Review</text>
+<text x="264" y="197" text-anchor="middle" fill="#3498db" font-size="6" font-family="sans-serif">✓ Easy share</text>
+</svg>

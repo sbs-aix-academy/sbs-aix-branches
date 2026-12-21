@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1a2533" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect x="16" y="18" width="888" height="484" rx="18" fill="#ffffff" filter="url(#shadow)"/>
+  <g transform="translate(16 18)">
+    
+    <rect x="0" y="0" width="920" height="520" fill="#f4f7fb"/>
+    <rect x="0" y="0" width="920" height="46" fill="#107c41"/>
+    <text x="26" y="30" fill="#fff" font-size="19" font-weight="800">Excel</text>
+    <text x="112" y="30" fill="#d9f5e6" font-size="14">홈</text>
+    <text x="158" y="30" fill="#d9f5e6" font-size="14">삽입</text>
+    <text x="214" y="30" fill="#d9f5e6" font-size="14">페이지 레이아웃</text>
+    <text x="334" y="30" fill="#d9f5e6" font-size="14">수식</text>
+    <rect x="0" y="46" width="920" height="54" fill="#fff" stroke="#d6dee8"/>
+    <rect x="22" y="60" width="66" height="26" rx="4" fill="#eaf5ef" stroke="#bddbc9"/>
+    <rect x="102" y="60" width="92" height="26" rx="4" fill="#f6f8fa" stroke="#dde4ec"/>
+    <rect x="210" y="60" width="150" height="26" rx="4" fill="#f6f8fa" stroke="#dde4ec"/>
+    <rect x="378" y="60" width="116" height="26" rx="4" fill="#f6f8fa" stroke="#dde4ec"/>
+    <text x="38" y="78" fill="#107c41" font-size="12" font-weight="800">붙여넣기</text>
+    <text x="118" y="78" fill="#4f5b6b" font-size="12">글꼴 / 맞춤</text>
+    <text x="226" y="78" fill="#4f5b6b" font-size="12">조건부 서식 / 표</text>
+    <text x="394" y="78" fill="#4f5b6b" font-size="12">찾기 / 정렬</text>
+  
+    
+    <rect x="54" y="138" width="520" height="248" fill="#fff" stroke="#cfd8e3"/>
+    <rect x="54" y="112" width="74" height="26" fill="#eef3f7" stroke="#d8e0e8"/>
+     <text x="64" y="134" fill="#637083" font-size="13" font-weight="700">A</text><rect x="128" y="112" width="74" height="26" fill="#eef3f7" stroke="#d8e0e8"/>
+     <text x="138" y="134" fill="#637083" font-size="13" font-weight="700">B</text><rect x="202" y="112" width="74" height="26" fill="#eef3f7" stroke="#d8e0e8"/>
+     <text x="212" y="134" fill="#637083" font-size="13" font-weight="700">C</text><rect x="276" y="112" width="74" height="26" fill="#eef3f7" stroke="#d8e0e8"/>
+     <text x="286" y="134" fill="#637083" font-size="13" font-weight="700">D</text><rect x="350" y="112" width="74" height="26" fill="#eef3f7" stroke="#d8e0e8"/>
+     <text x="360" y="134" fill="#637083" font-size="13" font-weight="700">E</text><rect x="424" y="112" width="74" height="26" fill="#eef3f7" stroke="#d8e0e8"/>
+     <text x="434" y="134" fill="#637083" font-size="13" font-weight="700">F</text><rect x="498" y="112" width="74" height="26" fill="#eef3f7" stroke="#d8e0e8"/>
+     <text x="508" y="134" fill="#637083" font-size="13" font-weight="700">G</text>
+    <rect x="20" y="138" width="34" height="31" fill="#eef3f7" stroke="#d8e0e8"/>
+     <text x="30" y="160" fill="#637083" font-size="13" font-weight="700">1</text><rect x="20" y="169" width="34" height="31" fill="#eef3f7" stroke="#d8e0e8"/>
+     <text x="30" y="191" fill="#637083" font-size="13" font-weight="700">2</text><rect x="20" y="200" width="34" height="31" fill="#eef3f7" stroke="#d8e0e8"/>
+     <text x="30" y="222" fill="#637083" font-size="13" font-weight="700">3</text><rect x="20" y="231" width="34" height="31" fill="#eef3f7" stroke="#d8e0e8"/>
+     <text x="30" y="253" fill="#637083" font-size="13" font-weight="700">4</text><rect x="20" y="262" width="34" height="31" fill="#eef3f7" stroke="#d8e0e8"/>
+     <text x="30" y="284" fill="#637083" font-size="13" font-weight="700">5</text><rect x="20" y="293" width="34" height="31" fill="#eef3f7" stroke="#d8e0e8"/>
+     <text x="30" y="315" fill="#637083" font-size="13" font-weight="700">6</text><rect x="20" y="324" width="34" height="31" fill="#eef3f7" stroke="#d8e0e8"/>
+     <text x="30" y="346" fill="#637083" font-size="13" font-weight="700">7</text><rect x="20" y="355" width="34" height="31" fill="#eef3f7" stroke="#d8e0e8"/>
+     <text x="30" y="377" fill="#637083" font-size="13" font-weight="700">8</text>
+    <rect x="54" y="138" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="128" y="138" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="202" y="138" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="276" y="138" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="350" y="138" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="424" y="138" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="498" y="138" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="54" y="169" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="128" y="169" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="202" y="169" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="276" y="169" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="350" y="169" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="424" y="169" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="498" y="169" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="54" y="200" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="128" y="200" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="202" y="200" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="276" y="200" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="350" y="200" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="424" y="200" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="498" y="200" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="54" y="231" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="128" y="231" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="202" y="231" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="276" y="231" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="350" y="231" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="424" y="231" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="498" y="231" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="54" y="262" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="128" y="262" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="202" y="262" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="276" y="262" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="350" y="262" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="424" y="262" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="498" y="262" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="54" y="293" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="128" y="293" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="202" y="293" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="276" y="293" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="350" y="293" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="424" y="293" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="498" y="293" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="54" y="324" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="128" y="324" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="202" y="324" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="276" y="324" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="350" y="324" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="424" y="324" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="498" y="324" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="54" y="355" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="128" y="355" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="202" y="355" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="276" y="355" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="350" y="355" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="424" y="355" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <rect x="498" y="355" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     
+  
+    
+      <rect x="54" y="138" width="74" height="31" fill="#e8f4ee" stroke="#d8e0e8"/>
+     <text x="64" y="160" fill="#107c41" font-size="13" font-weight="800">상품명</text>
+      <rect x="128" y="138" width="74" height="31" fill="#e8f4ee" stroke="#d8e0e8"/>
+     <text x="138" y="160" fill="#107c41" font-size="13" font-weight="800">수량</text>
+      <rect x="202" y="138" width="74" height="31" fill="#e8f4ee" stroke="#d8e0e8"/>
+     <text x="212" y="160" fill="#107c41" font-size="13" font-weight="800">단가</text>
+      <rect x="276" y="138" width="74" height="31" fill="#e8f4ee" stroke="#d8e0e8"/>
+     <text x="286" y="160" fill="#107c41" font-size="13" font-weight="800">금액</text>
+      <rect x="54" y="169" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <text x="64" y="191" fill="#243142" font-size="13" font-weight="500">노트북</text>
+      <rect x="128" y="169" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <text x="138" y="191" fill="#243142" font-size="13" font-weight="500">3</text>
+      <rect x="202" y="169" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <text x="212" y="191" fill="#243142" font-size="13" font-weight="500">850000</text>
+      <rect x="276" y="169" width="74" height="31" fill="#fff" stroke="#d8e0e8"/>
+     <text x="286" y="191" fill="#107c41" font-size="13" font-weight="800">=B2*C2</text>
+      <rect x="276" y="169" width="74" height="31" fill="none" stroke="#107c41" stroke-width="3"/>
+      <rect x="54" y="410" width="510" height="44" rx="8" fill="#fff" stroke="#d8e0e8"/>
+      <text x="72" y="438" fill="#536173" font-size="15">이름 상자 · 수식 입력줄 · 시트 탭 · 셀 이동과 복사</text>
+    
+    
+    <rect x="610" y="128" width="260" height="74" rx="10" fill="#fff" stroke="#dce4ec"/>
+    <text x="630" y="158" fill="#172033" font-size="22" font-weight="850">엑셀 2021 기초</text>
+    <text x="630" y="184" fill="#68717d" font-size="13">화면 구성과 데이터 입력·편집</text>
+  
+  </g>
+</svg>

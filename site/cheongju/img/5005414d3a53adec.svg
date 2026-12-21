@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#EFF3FB"/>
+  <rect x="0" y="0" width="400" height="28" fill="#2E4057"/>
+  <text x="12" y="19" font-family="Arial" font-size="12" fill="white" font-weight="bold">기출문제 연습 — 실전 합격 전략</text>
+  <!-- Strategy cards -->
+  <rect x="10" y="36" width="370" height="200" fill="white" stroke="#D0D0D0" stroke-width="1" rx="3"/>
+  <rect x="10" y="36" width="370" height="18" fill="#2E4057"/>
+  <text x="185" y="49" font-family="Arial" font-size="10" fill="white" text-anchor="middle" font-weight="bold">합격 전략 — 20 : 20 : 20</text>
+  <!-- Three strategy boxes -->
+  <rect x="20" y="62" width="105" height="100" fill="#DDEEFF" rx="4"/>
+  <text x="72" y="80" font-family="Arial" font-size="22" fill="#2B579A" text-anchor="middle" font-weight="bold">20분</text>
+  <text x="72" y="98" font-family="Arial" font-size="9" fill="#2B579A" text-anchor="middle" font-weight="bold">이론 + 분개</text>
+  <text x="72" y="112" font-family="Arial" font-size="8" fill="#555" text-anchor="middle">모르는 문제</text>
+  <text x="72" y="124" font-family="Arial" font-size="8" fill="#555" text-anchor="middle">체크 후 넘어갈 것</text>
+  <text x="72" y="136" font-family="Arial" font-size="8" fill="#555" text-anchor="middle">4지선다 15문제</text>
+  <text x="72" y="150" font-family="Arial" font-size="7" fill="#777" text-anchor="middle">이론 30점</text>
+  <rect x="143" y="62" width="105" height="100" fill="#FFE0CC" rx="4"/>
+  <text x="195" y="80" font-family="Arial" font-size="22" fill="#C74B00" text-anchor="middle" font-weight="bold">20분</text>
+  <text x="195" y="98" font-family="Arial" font-size="9" fill="#C74B00" text-anchor="middle" font-weight="bold">전표입력 + 수정</text>
+  <text x="195" y="112" font-family="Arial" font-size="8" fill="#555" text-anchor="middle">시간 내 못 푸는</text>
+  <text x="195" y="124" font-family="Arial" font-size="8" fill="#555" text-anchor="middle">문제는 포기</text>
+  <text x="195" y="136" font-family="Arial" font-size="8" fill="#555" text-anchor="middle">매입매출전표</text>
+  <text x="195" y="150" font-family="Arial" font-size="7" fill="#777" text-anchor="middle">실기 70점</text>
+  <rect x="266" y="62" width="105" height="100" fill="#E2F0D9" rx="4"/>
+  <text x="318" y="80" font-family="Arial" font-size="22" fill="#217346" text-anchor="middle" font-weight="bold">20분</text>
+  <text x="318" y="98" font-family="Arial" font-size="9" fill="#217346" text-anchor="middle" font-weight="bold">결산·조회·저장</text>
+  <text x="318" y="112" font-family="Arial" font-size="8" fill="#555" text-anchor="middle">답안 저장 후</text>
+  <text x="318" y="124" font-family="Arial" font-size="8" fill="#555" text-anchor="middle">이론 재검토</text>
+  <text x="318" y="136" font-family="Arial" font-size="8" fill="#555" text-anchor="middle">실습문제</text>
+  <text x="318" y="150" font-family="Arial" font-size="7" fill="#777" text-anchor="middle">건드리지 말 것</text>
+  <!-- Pass score -->
+  <rect x="20" y="172" width="350" height="24" fill="#2E4057" rx="3"/>
+  <text x="195" y="188" font-family="Arial" font-size="11" fill="white" text-anchor="middle" font-weight="bold">합격 기준: 이론 15점 + 실기 55점 이상 → 총 70점 합격</text>
+  <!-- Study order -->
+  <rect x="20" y="202" width="350" height="22" fill="#FFF3CD" rx="3"/>
+  <text x="25" y="217" font-family="Arial" font-size="8" fill="#856404" font-weight="bold">📚 풀이 순서: 조회 → 자산 → 매입매출전표 → 결산 → 전표입력/수정 → 원가 → 회계원리 → 부가세</text>
+</svg>

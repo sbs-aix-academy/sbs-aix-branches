@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#F5F7FA"/>
+  <rect x="0" y="0" width="400" height="28" fill="#2E4057"/>
+  <text x="12" y="19" font-family="Arial" font-size="12" fill="white" font-weight="bold">부채 · 자본 · 수익과 비용</text>
+
+  <!-- 부채 -->
+  <rect x="10" y="36" width="118" height="200" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="10" y="36" width="118" height="16" fill="#C74B00"/>
+  <text x="16" y="48" font-family="Arial" font-size="9" fill="white" font-weight="bold">부채 (Liability)</text>
+  <rect x="16" y="58" width="106" height="13" fill="#FFE0CC" rx="1"/>
+  <text x="20" y="68" font-family="Arial" font-size="8" fill="#C74B00" font-weight="bold">유동부채</text>
+  <text x="20" y="83" font-family="Arial" font-size="7" fill="#555">· 매입채무</text>
+  <text x="20" y="94" font-family="Arial" font-size="7" fill="#555">· 단기차입금</text>
+  <text x="20" y="105" font-family="Arial" font-size="7" fill="#555">· 미지급금</text>
+  <text x="20" y="116" font-family="Arial" font-size="7" fill="#555">· 선수금</text>
+  <rect x="16" y="124" width="106" height="13" fill="#FFE0CC" rx="1"/>
+  <text x="20" y="134" font-family="Arial" font-size="8" fill="#C74B00" font-weight="bold">비유동부채</text>
+  <text x="20" y="149" font-family="Arial" font-size="7" fill="#555">· 사채</text>
+  <text x="20" y="160" font-family="Arial" font-size="7" fill="#555">· 장기차입금</text>
+  <text x="20" y="171" font-family="Arial" font-size="7" fill="#555">· 퇴직급여충당부채</text>
+  <rect x="16" y="196" width="106" height="26" fill="#FFF0E8" rx="2"/>
+  <text x="22" y="208" font-family="Arial" font-size="7" fill="#C74B00">부채 = 타인자본</text>
+  <text x="22" y="219" font-family="Arial" font-size="7" fill="#555">상환의무 있음</text>
+
+  <!-- 자본 -->
+  <rect x="140" y="36" width="118" height="200" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="140" y="36" width="118" height="16" fill="#217346"/>
+  <text x="146" y="48" font-family="Arial" font-size="9" fill="white" font-weight="bold">자본 (Equity)</text>
+  <rect x="146" y="58" width="106" height="13" fill="#C6EFCE" rx="1"/>
+  <text x="150" y="68" font-family="Arial" font-size="8" fill="#217346" font-weight="bold">자본금</text>
+  <text x="150" y="83" font-family="Arial" font-size="7" fill="#555">· 보통주자본금</text>
+  <text x="150" y="94" font-family="Arial" font-size="7" fill="#555">· 우선주자본금</text>
+  <rect x="146" y="102" width="106" height="13" fill="#C6EFCE" rx="1"/>
+  <text x="150" y="112" font-family="Arial" font-size="8" fill="#217346" font-weight="bold">자본잉여금</text>
+  <text x="150" y="127" font-family="Arial" font-size="7" fill="#555">· 주식발행초과금</text>
+  <rect x="146" y="135" width="106" height="13" fill="#C6EFCE" rx="1"/>
+  <text x="150" y="145" font-family="Arial" font-size="8" fill="#217346" font-weight="bold">이익잉여금</text>
+  <text x="150" y="160" font-family="Arial" font-size="7" fill="#555">· 이익준비금</text>
+  <text x="150" y="171" font-family="Arial" font-size="7" fill="#555">· 미처분이익잉여금</text>
+  <rect x="146" y="196" width="106" height="26" fill="#E8F4ED" rx="2"/>
+  <text x="152" y="208" font-family="Arial" font-size="7" fill="#217346">자본 = 자기자본</text>
+  <text x="152" y="219" font-family="Arial" font-size="7" fill="#555">상환의무 없음</text>
+
+  <!-- 수익·비용 -->
+  <rect x="270" y="36" width="120" height="200" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="270" y="36" width="120" height="16" fill="#2E4057"/>
+  <text x="276" y="48" font-family="Arial" font-size="9" fill="white" font-weight="bold">수익 · 비용</text>
+  <rect x="276" y="58" width="108" height="13" fill="#DDEEFF" rx="1"/>
+  <text x="280" y="68" font-family="Arial" font-size="8" fill="#2B579A" font-weight="bold">수익 (Revenue)</text>
+  <text x="280" y="83" font-family="Arial" font-size="7" fill="#555">· 매출액</text>
+  <text x="280" y="94" font-family="Arial" font-size="7" fill="#555">· 이자수익</text>
+  <text x="280" y="105" font-family="Arial" font-size="7" fill="#555">· 임대료수익</text>
+  <text x="280" y="116" font-family="Arial" font-size="7" fill="#555">· 유형자산처분이익</text>
+  <rect x="276" y="124" width="108" height="13" fill="#FFE0CC" rx="1"/>
+  <text x="280" y="134" font-family="Arial" font-size="8" fill="#C74B00" font-weight="bold">비용 (Expense)</text>
+  <text x="280" y="149" font-family="Arial" font-size="7" fill="#555">· 매출원가</text>
+  <text x="280" y="160" font-family="Arial" font-size="7" fill="#555">· 판매비와관리비</text>
+  <text x="280" y="171" font-family="Arial" font-size="7" fill="#555">· 이자비용</text>
+  <text x="280" y="182" font-family="Arial" font-size="7" fill="#555">· 법인세비용</text>
+  <rect x="276" y="196" width="108" height="26" fill="#FFF3CD" rx="2"/>
+  <text x="282" y="208" font-family="Arial" font-size="7" fill="#856404">수익 - 비용 = 순이익</text>
+  <text x="282" y="219" font-family="Arial" font-size="7" fill="#555">손익계산서 반영</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+<rect width="300" height="220" fill="#fafafa"/>
+<text x="150" y="18" text-anchor="middle" fill="#222" font-size="11" font-family="sans-serif" font-weight="700">UI Style Guide</text>
+<!-- color palette -->
+<text x="12" y="33" fill="#555" font-size="8" font-family="sans-serif" font-weight="700">Color System</text>
+<rect x="12" y="38" width="30" height="30" fill="#5B3FCC" rx="4"/>
+<text x="27" y="78" text-anchor="middle" fill="#888" font-size="6" font-family="sans-serif">Primary</text>
+<rect x="48" y="38" width="30" height="30" fill="#9B8EE8" rx="4"/>
+<text x="63" y="78" text-anchor="middle" fill="#888" font-size="6" font-family="sans-serif">Secondary</text>
+<rect x="84" y="38" width="30" height="30" fill="#00d4aa" rx="4"/>
+<text x="99" y="78" text-anchor="middle" fill="#888" font-size="6" font-family="sans-serif">Accent</text>
+<rect x="120" y="38" width="30" height="30" fill="#EEF2FA" rx="4" stroke="#ddd" stroke-width="0.5"/>
+<text x="135" y="78" text-anchor="middle" fill="#888" font-size="6" font-family="sans-serif">Background</text>
+<rect x="156" y="38" width="30" height="30" fill="#222" rx="4"/>
+<text x="171" y="78" text-anchor="middle" fill="#888" font-size="6" font-family="sans-serif">Text</text>
+<rect x="192" y="38" width="30" height="30" fill="#e74c3c" rx="4"/>
+<text x="207" y="78" text-anchor="middle" fill="#888" font-size="6" font-family="sans-serif">Error</text>
+<!-- typography -->
+<line x1="12" y1="85" x2="288" y2="85" stroke="#eee" stroke-width="1"/>
+<text x="12" y="98" fill="#555" font-size="8" font-family="sans-serif" font-weight="700">Typography</text>
+<text x="12" y="112" fill="#222" font-size="16" font-family="sans-serif" font-weight="700">Heading H1</text>
+<text x="12" y="126" fill="#333" font-size="12" font-family="sans-serif" font-weight="600">Heading H2 — Subtitle</text>
+<text x="12" y="138" fill="#555" font-size="9" font-family="sans-serif">Body text — Regular 14px line-height 1.6</text>
+<text x="12" y="150" fill="#888" font-size="8" font-family="sans-serif">Caption — Small 12px letter-spacing 0.4px</text>
+<!-- components -->
+<line x1="12" y1="158" x2="288" y2="158" stroke="#eee" stroke-width="1"/>
+<text x="12" y="170" fill="#555" font-size="8" font-family="sans-serif" font-weight="700">Components</text>
+<rect x="12" y="175" width="55" height="22" fill="#5B3FCC" rx="4"/>
+<text x="39" y="189" text-anchor="middle" fill="#fff" font-size="8" font-family="sans-serif">Primary</text>
+<rect x="74" y="175" width="55" height="22" fill="#fff" stroke="#5B3FCC" stroke-width="1.5" rx="4"/>
+<text x="101" y="189" text-anchor="middle" fill="#5B3FCC" font-size="8" font-family="sans-serif">Secondary</text>
+<rect x="136" y="175" width="55" height="22" fill="#EEF2FA" rx="4"/>
+<text x="163" y="189" text-anchor="middle" fill="#555" font-size="8" font-family="sans-serif">Tertiary</text>
+<rect x="198" y="175" width="22" height="22" fill="#EEF2FA" rx="4"/>
+<text x="209" y="189" text-anchor="middle" fill="#5B3FCC" font-size="14">⚙</text>
+<rect x="225" y="175" width="22" height="22" fill="#EEF2FA" rx="4"/>
+<text x="236" y="189" text-anchor="middle" fill="#5B3FCC" font-size="14">🔔</text>
+<rect x="252" y="175" width="22" height="22" fill="#EEF2FA" rx="4"/>
+<text x="263" y="189" text-anchor="middle" fill="#5B3FCC" font-size="14">✉</text>
+</svg>

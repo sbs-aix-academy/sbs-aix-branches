@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+<rect width="300" height="220" fill="#0f172a"/>
+<text x="150" y="16" text-anchor="middle" fill="#f8fafc" font-size="10" font-family="sans-serif" font-weight="700">UX/UI Process Portfolio</text>
+<!-- timeline -->
+<line x1="30" y1="35" x2="30" y2="195" stroke="#5B3FCC" stroke-width="2"/>
+<!-- step 1 -->
+<circle cx="30" cy="50" r="7" fill="#5B3FCC"/>
+<text x="44" y="46" fill="#f8fafc" font-size="8" font-family="sans-serif" font-weight="700">01 Research</text>
+<text x="44" y="57" fill="#94a3b8" font-size="7" font-family="sans-serif">User interviews · Survey · Persona</text>
+<rect x="200" y="38" width="86" height="28" fill="#1e293b" rx="4"/>
+<text x="243" y="52" text-anchor="middle" fill="#94a3b8" font-size="6" font-family="sans-serif">👥 12 User Interviews</text>
+<text x="243" y="62" text-anchor="middle" fill="#94a3b8" font-size="6" font-family="sans-serif">📊 Survey 150+</text>
+<!-- step 2 -->
+<circle cx="30" cy="85" r="7" fill="#9B8EE8"/>
+<text x="44" y="81" fill="#f8fafc" font-size="8" font-family="sans-serif" font-weight="700">02 Define &amp; IA</text>
+<text x="44" y="92" fill="#94a3b8" font-size="7" font-family="sans-serif">User journey · Information Architecture</text>
+<!-- step 3 -->
+<circle cx="30" cy="118" r="7" fill="#5B3FCC"/>
+<text x="44" y="114" fill="#f8fafc" font-size="8" font-family="sans-serif" font-weight="700">03 Wireframe</text>
+<text x="44" y="125" fill="#94a3b8" font-size="7" font-family="sans-serif">Lo-fi → Hi-fi wireframe · Prototype</text>
+<rect x="200" y="106" width="86" height="22" fill="#1e293b" rx="4"/>
+<text x="243" y="120" text-anchor="middle" fill="#9B8EE8" font-size="7" font-family="sans-serif">48 Screens designed</text>
+<!-- step 4 -->
+<circle cx="30" cy="150" r="7" fill="#00d4aa"/>
+<text x="44" y="146" fill="#f8fafc" font-size="8" font-family="sans-serif" font-weight="700">04 Visual Design</text>
+<text x="44" y="157" fill="#94a3b8" font-size="7" font-family="sans-serif">Style Guide · Component Library</text>
+<!-- step 5 -->
+<circle cx="30" cy="183" r="7" fill="#5B3FCC"/>
+<text x="44" y="179" fill="#f8fafc" font-size="8" font-family="sans-serif" font-weight="700">05 Handoff</text>
+<text x="44" y="190" fill="#94a3b8" font-size="7" font-family="sans-serif">Dev spec · Asset export · Presentation</text>
+<rect x="200" y="171" width="86" height="22" fill="#5B3FCC" rx="4"/>
+<text x="243" y="185" text-anchor="middle" fill="#fff" font-size="7" font-family="sans-serif">✓ Portfolio Ready!</text>
+</svg>

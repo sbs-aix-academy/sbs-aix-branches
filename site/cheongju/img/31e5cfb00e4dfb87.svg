@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+<rect width="300" height="220" fill="#2c2c2c"/>
+<rect x="0" y="0" width="80" height="220" fill="#1e1e1e"/>
+<text x="10" y="20" fill="#888" font-size="8" font-family="sans-serif">Layers</text>
+<rect x="8" y="28" width="64" height="12" fill="#444" rx="2"/>
+<text x="12" y="37" fill="#ccc" font-size="7" font-family="sans-serif">◻ Group 36894</text>
+<rect x="12" y="44" width="56" height="10" fill="#383838" rx="1"/>
+<text x="16" y="52" fill="#aaa" font-size="7" font-family="sans-serif">↕ Home</text>
+<rect x="12" y="58" width="56" height="10" fill="#383838" rx="1"/>
+<text x="16" y="66" fill="#aaa" font-size="7" font-family="sans-serif">↕ Profile</text>
+<!-- main canvas -->
+<rect x="85" y="30" width="130" height="160" fill="#383838" rx="4"/>
+<circle cx="120" cy="75" r="22" fill="#5B3FCC"/>
+<text x="120" y="80" text-anchor="middle" fill="#fff" font-size="14" font-family="sans-serif">⚡</text>
+<circle cx="180" cy="75" r="22" fill="#383838" stroke="#5B3FCC" stroke-width="1.5"/>
+<text x="180" y="80" text-anchor="middle" fill="#888" font-size="14" font-family="sans-serif">☰</text>
+<text x="110" y="115" fill="#aaa" font-size="7" font-family="sans-serif">Home</text>
+<text x="168" y="115" fill="#888" font-size="7" font-family="sans-serif">Profile</text>
+<circle cx="150" cy="145" r="10" fill="#5B3FCC"/>
+<text x="150" y="150" text-anchor="middle" fill="#fff" font-size="12" font-family="sans-serif">+</text>
+<!-- right panel -->
+<rect x="220" y="15" width="75" height="200" fill="#1e1e1e"/>
+<text x="225" y="30" fill="#888" font-size="7" font-family="sans-serif">Parent component</text>
+<text x="225" y="42" fill="#9B8EE8" font-size="7" font-family="sans-serif">◻ Group 36894</text>
+<text x="225" y="58" fill="#888" font-size="7" font-family="sans-serif">Current variant</text>
+<rect x="225" y="62" width="65" height="14" fill="#333" rx="2"/>
+<text x="228" y="72" fill="#ccc" font-size="7" font-family="sans-serif">Property 1: Var2</text>
+<text x="225" y="85" fill="#888" font-size="7" font-family="sans-serif">Auto layout</text>
+<text x="225" y="100" fill="#888" font-size="7" font-family="sans-serif">Constraints</text>
+<text x="225" y="115" fill="#888" font-size="7" font-family="sans-serif">Layer</text>
+<text x="225" y="128" fill="#888" font-size="7" font-family="sans-serif">100%</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#F5F0E8"/>
+  <rect x="0" y="0" width="400" height="28" fill="#D04D0A"/>
+  <text x="12" y="19" font-family="Arial" font-size="12" fill="white" font-weight="bold">PowerPoint — SmartArt &amp; 애니메이션</text>
+  <!-- SmartArt -->
+  <rect x="10" y="38" width="250" height="165" fill="white" stroke="#D0D0D0" stroke-width="1" rx="3"/>
+  <rect x="10" y="38" width="250" height="16" fill="#D04D0A"/>
+  <text x="16" y="50" font-family="Arial" font-size="9" fill="white" font-weight="bold">SmartArt — 프로세스형</text>
+  <!-- Process boxes -->
+  <rect x="20" y="64" width="65" height="50" fill="#D04D0A" rx="4"/>
+  <text x="52" y="84" font-family="Arial" font-size="8" fill="white" text-anchor="middle" font-weight="bold">Step 1</text>
+  <text x="52" y="97" font-family="Arial" font-size="7" fill="rgba(255,255,255,0.9)" text-anchor="middle">기획</text>
+  <polygon points="87,89 97,89 97,84 107,89 97,94 97,89" fill="#B8860B"/>
+  <rect x="108" y="64" width="65" height="50" fill="#FF8C42" rx="4"/>
+  <text x="140" y="84" font-family="Arial" font-size="8" fill="white" text-anchor="middle" font-weight="bold">Step 2</text>
+  <text x="140" y="97" font-family="Arial" font-size="7" fill="rgba(255,255,255,0.9)" text-anchor="middle">실행</text>
+  <polygon points="175,89 185,89 185,84 195,89 185,94 185,89" fill="#B8860B"/>
+  <rect x="196" y="64" width="55" height="50" fill="#D04D0A" rx="4" opacity="0.8"/>
+  <text x="223" y="84" font-family="Arial" font-size="8" fill="white" text-anchor="middle" font-weight="bold">Step 3</text>
+  <text x="223" y="97" font-family="Arial" font-size="7" fill="rgba(255,255,255,0.9)" text-anchor="middle">완료</text>
+  <!-- Animation indicator -->
+  <rect x="15" y="128" width="240" height="60" fill="#FFF5F0" rx="3" stroke="#FF8C42" stroke-width="1"/>
+  <text x="22" y="143" font-family="Arial" font-size="9" fill="#D04D0A" font-weight="bold">🎞 애니메이션 효과</text>
+  <text x="22" y="158" font-family="Arial" font-size="8" fill="#555">나타내기: 밝기 변경, 날아오기</text>
+  <text x="22" y="171" font-family="Arial" font-size="8" fill="#555">강조: 확대/축소, 색상 변경</text>
+  <text x="22" y="184" font-family="Arial" font-size="8" fill="#555">이동 경로: 직선, 곡선, 사용자 지정</text>
+  <!-- Animation panel right -->
+  <rect x="270" y="38" width="120" height="165" fill="white" stroke="#D0D0D0" stroke-width="1" rx="3"/>
+  <rect x="270" y="38" width="120" height="16" fill="#FF8C42"/>
+  <text x="276" y="50" font-family="Arial" font-size="9" fill="white" font-weight="bold">애니메이션 창</text>
+  <rect x="276" y="60" width="108" height="12" fill="#FFE0CC" rx="1"/>
+  <text x="280" y="70" font-family="Arial" font-size="7" fill="#555">▶ 제목: 날아오기</text>
+  <rect x="276" y="76" width="108" height="12" fill="#FFE0CC" rx="1"/>
+  <text x="280" y="86" font-family="Arial" font-size="7" fill="#555">▶ 텍스트: 나타내기</text>
+  <rect x="276" y="92" width="108" height="12" fill="#FFE0CC" rx="1"/>
+  <text x="280" y="102" font-family="Arial" font-size="7" fill="#555">▶ SmartArt: 순서대로</text>
+  <rect x="276" y="108" width="108" height="12" fill="#DDEEFF" rx="1"/>
+  <text x="280" y="118" font-family="Arial" font-size="7" fill="#2B579A">▶ 슬라이드 전환</text>
+  <text x="276" y="140" font-family="Arial" font-size="7" fill="#777">지속시간: 0.5초</text>
+  <text x="276" y="153" font-family="Arial" font-size="7" fill="#777">지연: 클릭시</text>
+</svg>

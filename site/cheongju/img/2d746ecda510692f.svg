@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#F0F7F1"/>
+  <rect x="0" y="0" width="400" height="28" fill="#217346"/>
+  <text x="12" y="19" font-family="Arial" font-size="12" fill="white" font-weight="bold">Excel — VLOOKUP / IF / RANK 함수</text>
+  <rect x="10" y="38" width="380" height="180" fill="white" stroke="#D0D0D0" stroke-width="1" rx="3"/>
+  <!-- Table header -->
+  <rect x="10" y="38" width="380" height="20" fill="#217346"/>
+  <text x="20" y="52" font-family="Arial" font-size="9" fill="white" font-weight="bold">사원코드</text>
+  <text x="90" y="52" font-family="Arial" font-size="9" fill="white" font-weight="bold">이름</text>
+  <text x="155" y="52" font-family="Arial" font-size="9" fill="white" font-weight="bold">부서명</text>
+  <text x="235" y="52" font-family="Arial" font-size="9" fill="white" font-weight="bold">점수</text>
+  <text x="295" y="52" font-family="Arial" font-size="9" fill="white" font-weight="bold">순위</text>
+  <text x="340" y="52" font-family="Arial" font-size="9" fill="white" font-weight="bold">등급</text>
+  <line x1="10" y1="58" x2="390" y2="58" stroke="#D0D0D0" stroke-width="0.5"/>
+  <!-- Data -->
+  <text x="20" y="72" font-family="Arial" font-size="9" fill="#333">A-001</text>
+  <text x="90" y="72" font-family="Arial" font-size="9" fill="#333">김영민</text>
+  <text x="155" y="72" font-family="Arial" font-size="9" fill="#333">=VLOOKUP(A2,부서표,2,0)</text>
+  <text x="235" y="72" font-family="Arial" font-size="9" fill="#333">88</text>
+  <text x="295" y="72" font-family="Arial" font-size="9" fill="#217346" font-weight="bold">=RANK(D2,$D$2:$D$6)</text>
+  <text x="340" y="72" font-family="Arial" font-size="9" fill="#333">B</text>
+  <line x1="10" y1="76" x2="390" y2="76" stroke="#E8E8E8" stroke-width="0.5"/>
+  <text x="20" y="90" font-family="Arial" font-size="9" fill="#333">A-002</text>
+  <text x="90" y="90" font-family="Arial" font-size="9" fill="#333">이수진</text>
+  <text x="155" y="90" font-family="Arial" font-size="9" fill="#333">영업팀</text>
+  <text x="235" y="90" font-family="Arial" font-size="9" fill="#333">95</text>
+  <rect x="288" y="82" width="40" height="14" fill="#C6EFCE"/>
+  <text x="295" y="92" font-family="Arial" font-size="9" fill="#333" font-weight="bold">1</text>
+  <text x="340" y="90" font-family="Arial" font-size="9" fill="#217346" font-weight="bold">A+</text>
+  <line x1="10" y1="94" x2="390" y2="94" stroke="#E8E8E8" stroke-width="0.5"/>
+  <!-- Formula callout -->
+  <rect x="15" y="130" width="370" height="50" fill="#E8F4ED" rx="4" stroke="#217346" stroke-width="1"/>
+  <text x="24" y="148" font-family="Arial" font-size="10" fill="#185A36" font-weight="bold">📌 주요 함수 예시</text>
+  <text x="24" y="163" font-family="Arial" font-size="9" fill="#217346">=VLOOKUP(A2, 부서코드표, 2, FALSE)</text>
+  <text x="24" y="175" font-family="Arial" font-size="9" fill="#217346">=IF(D2&gt;=90, "A+", IF(D2&gt;=80, "A", "B"))</text>
+  <!-- CHOOSE example -->
+  <rect x="15" y="188" width="370" height="24" fill="#FFF3CD" rx="3"/>
+  <text x="24" y="204" font-family="Arial" font-size="9" fill="#856404">=CHOOSE(RANK(D2,$D:$D), "1등","2등","3등","4등","5등")</text>
+</svg>

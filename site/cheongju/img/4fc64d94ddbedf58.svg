@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#F5F7FA"/>
+  <rect x="0" y="0" width="400" height="28" fill="#2E4057"/>
+  <text x="12" y="19" font-family="Arial" font-size="12" fill="white" font-weight="bold">세금계산서 · 영수증 · 과세표준</text>
+
+  <!-- 세금계산서 샘플 -->
+  <rect x="10" y="36" width="230" height="150" fill="white" stroke="#2E4057" stroke-width="1.5" rx="2"/>
+  <rect x="10" y="36" width="230" height="16" fill="#2E4057"/>
+  <text x="90" y="48" font-family="Arial" font-size="9" fill="white" text-anchor="middle" font-weight="bold">세금계산서 (공급자 보관용)</text>
+  <rect x="16" y="56" width="218" height="12" fill="#E8F0FB"/>
+  <text x="20" y="65" font-family="Arial" font-size="8" fill="#333" font-weight="bold">공급자</text>
+  <text x="100" y="65" font-family="Arial" font-size="8" fill="#555">등록번호: 123-45-67890</text>
+  <line x1="16" y1="68" x2="228" y2="68" stroke="#DDD" stroke-width="0.5"/>
+  <text x="20" y="79" font-family="Arial" font-size="7" fill="#555">상호: (주)SBS아카데미  대표자: 홍길동</text>
+  <line x1="16" y1="82" x2="228" y2="82" stroke="#DDD" stroke-width="0.5"/>
+  <rect x="16" y="82" width="218" height="12" fill="#FFF0E8"/>
+  <text x="20" y="91" font-family="Arial" font-size="8" fill="#C74B00" font-weight="bold">공급받는자</text>
+  <text x="100" y="91" font-family="Arial" font-size="8" fill="#555">등록번호: 456-78-90123</text>
+  <line x1="16" y1="94" x2="228" y2="94" stroke="#DDD" stroke-width="0.5"/>
+  <text x="20" y="105" font-family="Arial" font-size="7" fill="#555">상호: (주)고객사  대표자: 김철수</text>
+  <line x1="16" y1="108" x2="228" y2="108" stroke="#DDD" stroke-width="0.5"/>
+  <!-- amount row -->
+  <rect x="16" y="108" width="218" height="12" fill="#E8F0FB"/>
+  <text x="20" y="118" font-family="Arial" font-size="7" fill="#333" font-weight="bold">공급가액</text>
+  <text x="90" y="118" font-family="Arial" font-size="7" fill="#333">1,000,000원</text>
+  <text x="150" y="118" font-family="Arial" font-size="7" fill="#C74B00" font-weight="bold">세액</text>
+  <text x="180" y="118" font-family="Arial" font-size="7" fill="#C74B00">100,000원</text>
+  <line x1="16" y1="120" x2="228" y2="120" stroke="#2E4057" stroke-width="1"/>
+  <rect x="16" y="120" width="218" height="14" fill="#EFF3FB"/>
+  <text x="20" y="131" font-family="Arial" font-size="8" fill="#2E4057" font-weight="bold">합계금액: 1,100,000원</text>
+  <!-- 발행일 -->
+  <text x="20" y="148" font-family="Arial" font-size="7" fill="#777">작성일자: 2025년 1월 15일  비고: 정상 과세거래</text>
+  <rect x="16" y="154" width="218" height="14" fill="#FFF3CD" rx="1"/>
+  <text x="20" y="164" font-family="Arial" font-size="7" fill="#856404">📌 전자세금계산서: 발행일 다음날 24시까지 전송</text>
+  <rect x="16" y="170" width="218" height="10" fill="#C6EFCE" rx="1"/>
+  <text x="20" y="178" font-family="Arial" font-size="7" fill="#217346">→ 매입매출전표 유형 51(과세매입) 으로 입력</text>
+
+  <!-- 과세표준 계산 -->
+  <rect x="250" y="36" width="140" height="200" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="250" y="36" width="140" height="16" fill="#C74B00"/>
+  <text x="256" y="48" font-family="Arial" font-size="9" fill="white" font-weight="bold">과세표준 계산</text>
+  <rect x="256" y="58" width="128" height="50" fill="#FFF0E8" rx="2"/>
+  <text x="262" y="70" font-family="Arial" font-size="8" fill="#C74B00" font-weight="bold">과세표준</text>
+  <text x="262" y="83" font-family="Arial" font-size="7" fill="#555">= 공급가액의 합계</text>
+  <text x="262" y="96" font-family="Arial" font-size="7" fill="#555">(부가세 제외 금액)</text>
+  <rect x="256" y="116" width="128" height="50" fill="#DDEEFF" rx="2"/>
+  <text x="262" y="128" font-family="Arial" font-size="8" fill="#2B579A" font-weight="bold">납부(환급)세액</text>
+  <text x="262" y="141" font-family="Arial" font-size="7" fill="#555">= 매출세액</text>
+  <text x="262" y="154" font-family="Arial" font-size="7" fill="#555">  - 매입세액</text>
+
+  <!-- 영수증 구분표 -->
+  <rect x="10" y="196" width="230" height="40" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="10" y="196" width="230" height="14" fill="#2E4057"/>
+  <text x="16" y="206" font-family="Arial" font-size="8" fill="white" font-weight="bold">세금계산서 vs 영수증 비교</text>
+  <text x="16" y="220" font-family="Arial" font-size="7" fill="#555">세금계산서: 사업자 간 거래, VAT 공제 가능</text>
+  <text x="16" y="231" font-family="Arial" font-size="7" fill="#555">영수증: 소비자 거래, VAT 공제 불가</text>
+
+  <rect x="256" y="175" width="128" height="56" fill="#E8F4ED" rx="2"/>
+  <text x="262" y="187" font-family="Arial" font-size="8" fill="#217346" font-weight="bold">신고기간</text>
+  <text x="262" y="200" font-family="Arial" font-size="7" fill="#555">1기: 1/1 ~ 6/30</text>
+  <text x="262" y="212" font-family="Arial" font-size="7" fill="#555">2기: 7/1 ~ 12/31</text>
+  <text x="262" y="224" font-family="Arial" font-size="7" fill="#555">신고: 다음달 25일까지</text>
+</svg>

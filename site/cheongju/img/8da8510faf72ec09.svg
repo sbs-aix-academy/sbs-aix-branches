@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#F5F7FA"/>
+  <rect x="0" y="0" width="400" height="28" fill="#2E4057"/>
+  <text x="12" y="19" font-family="Arial" font-size="12" fill="white" font-weight="bold">소득세 — 근로소득 · 사업소득 · 종합소득공제</text>
+  <!-- Income types -->
+  <rect x="10" y="36" width="380" height="80" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="10" y="36" width="380" height="16" fill="#2E4057"/>
+  <text x="16" y="48" font-family="Arial" font-size="9" fill="white" font-weight="bold">종합소득 구성</text>
+  <!-- 6 income types -->
+  <rect x="16" y="57" width="56" height="30" fill="#DDEEFF" rx="2"/>
+  <text x="44" y="69" font-family="Arial" font-size="8" fill="#2B579A" text-anchor="middle" font-weight="bold">이자소득</text>
+  <text x="44" y="81" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">금융기관이자</text>
+  <rect x="79" y="57" width="56" height="30" fill="#FFE0CC" rx="2"/>
+  <text x="107" y="69" font-family="Arial" font-size="8" fill="#C74B00" text-anchor="middle" font-weight="bold">배당소득</text>
+  <text x="107" y="81" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">주식배당금</text>
+  <rect x="142" y="57" width="56" height="30" fill="#E2F0D9" rx="2"/>
+  <text x="170" y="69" font-family="Arial" font-size="8" fill="#217346" text-anchor="middle" font-weight="bold">사업소득</text>
+  <text x="170" y="81" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">개인사업자</text>
+  <rect x="205" y="57" width="56" height="30" fill="#FDE8D8" rx="2"/>
+  <text x="233" y="69" font-family="Arial" font-size="8" fill="#C74B00" text-anchor="middle" font-weight="bold">근로소득</text>
+  <text x="233" y="81" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">급여·상여금</text>
+  <rect x="268" y="57" width="56" height="30" fill="#FFF3CD" rx="2"/>
+  <text x="296" y="69" font-family="Arial" font-size="8" fill="#856404" text-anchor="middle" font-weight="bold">기타소득</text>
+  <text x="296" y="81" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">강연료 등</text>
+  <rect x="331" y="57" width="52" height="30" fill="#E8E8FF" rx="2"/>
+  <text x="357" y="69" font-family="Arial" font-size="8" fill="#5555AA" text-anchor="middle" font-weight="bold">연금소득</text>
+  <text x="357" y="81" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">국민연금</text>
+  <!-- Year-end settlement -->
+  <rect x="10" y="125" width="185" height="120" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="10" y="125" width="185" height="16" fill="#4472C4"/>
+  <text x="16" y="137" font-family="Arial" font-size="9" fill="white" font-weight="bold">연말정산 계산 구조</text>
+  <text x="16" y="153" font-family="Arial" font-size="8" fill="#333">총급여액</text>
+  <text x="188" y="153" font-family="Arial" font-size="8" fill="#333" text-anchor="end">50,000,000</text>
+  <text x="16" y="165" font-family="Arial" font-size="8" fill="#C74B00">(-) 근로소득공제</text>
+  <text x="188" y="165" font-family="Arial" font-size="8" fill="#C74B00" text-anchor="end">12,750,000</text>
+  <line x1="16" y1="169" x2="188" y2="169" stroke="#DDD" stroke-width="0.5"/>
+  <text x="16" y="181" font-family="Arial" font-size="8" fill="#333">근로소득금액</text>
+  <text x="188" y="181" font-family="Arial" font-size="8" fill="#333" text-anchor="end">37,250,000</text>
+  <text x="16" y="193" font-family="Arial" font-size="8" fill="#C74B00">(-) 종합소득공제</text>
+  <text x="188" y="193" font-family="Arial" font-size="8" fill="#C74B00" text-anchor="end">8,000,000</text>
+  <line x1="16" y1="197" x2="188" y2="197" stroke="#4472C4" stroke-width="1"/>
+  <rect x="16" y="202" width="172" height="14" fill="#DDEEFF" rx="2"/>
+  <text x="22" y="213" font-family="Arial" font-size="8" fill="#2B579A" font-weight="bold">과세표준: 29,250,000</text>
+  <text x="16" y="232" font-family="Arial" font-size="7" fill="#777">× 세율(기본세율) → 산출세액 → (-) 세액공제</text>
+  <!-- Deduction types -->
+  <rect x="205" y="125" width="185" height="120" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="205" y="125" width="185" height="16" fill="#ED7D31"/>
+  <text x="211" y="137" font-family="Arial" font-size="9" fill="white" font-weight="bold">주요 소득공제 항목</text>
+  <text x="211" y="153" font-family="Arial" font-size="8" fill="#555">• 인적공제: 본인·배우자·부양가족</text>
+  <text x="211" y="166" font-family="Arial" font-size="8" fill="#555">• 신용카드: 사용금액의 15~40%</text>
+  <text x="211" y="179" font-family="Arial" font-size="8" fill="#555">• 국민연금: 납부액 전액</text>
+  <text x="211" y="192" font-family="Arial" font-size="8" fill="#555">• 건강보험: 납부액 전액</text>
+  <text x="211" y="205" font-family="Arial" font-size="8" fill="#555">• 주택자금공제: 이자상환액</text>
+  <rect x="211" y="215" width="174" height="24" fill="#FFF3CD" rx="2"/>
+  <text x="217" y="226" font-family="Arial" font-size="7" fill="#856404" font-weight="bold">세액공제: 자녀세액공제 · 교육비 · 의료비</text>
+  <text x="217" y="236" font-family="Arial" font-size="7" fill="#856404">기부금 · 월세액 세액공제</text>
+</svg>

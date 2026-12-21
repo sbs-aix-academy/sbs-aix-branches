@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+<rect width="300" height="220" fill="#fff"/>
+<text x="150" y="16" text-anchor="middle" fill="#222" font-size="11" font-family="sans-serif" font-weight="700">Design Iteration Loop</text>
+<!-- circle process -->
+<circle cx="150" cy="115" r="75" fill="none" stroke="#EEF2FA" stroke-width="2"/>
+<!-- 5 stages around circle -->
+<circle cx="150" cy="42" r="22" fill="#5B3FCC"/>
+<text x="150" y="38" text-anchor="middle" fill="#fff" font-size="8" font-family="sans-serif">Research</text>
+<text x="150" y="50" text-anchor="middle" fill="#fff" font-size="8" font-family="sans-serif">사용자 조사</text>
+<circle cx="220" cy="80" r="22" fill="#9B8EE8"/>
+<text x="220" y="76" text-anchor="middle" fill="#fff" font-size="8" font-family="sans-serif">Ideate</text>
+<text x="220" y="88" text-anchor="middle" fill="#fff" font-size="8" font-family="sans-serif">아이디어</text>
+<circle cx="210" cy="162" r="22" fill="#5B3FCC"/>
+<text x="210" y="158" text-anchor="middle" fill="#fff" font-size="8" font-family="sans-serif">Prototype</text>
+<text x="210" y="170" text-anchor="middle" fill="#fff" font-size="8" font-family="sans-serif">프로토타입</text>
+<circle cx="90" cy="162" r="22" fill="#9B8EE8"/>
+<text x="90" y="158" text-anchor="middle" fill="#fff" font-size="8" font-family="sans-serif">Test</text>
+<text x="90" y="170" text-anchor="middle" fill="#fff" font-size="8" font-family="sans-serif">테스트</text>
+<circle cx="80" cy="80" r="22" fill="#00d4aa"/>
+<text x="80" y="76" text-anchor="middle" fill="#fff" font-size="8" font-family="sans-serif">Design</text>
+<text x="80" y="88" text-anchor="middle" fill="#fff" font-size="8" font-family="sans-serif">디자인</text>
+<!-- center -->
+<circle cx="150" cy="115" r="25" fill="#EEF2FA"/>
+<text x="150" y="112" text-anchor="middle" fill="#5B3FCC" font-size="8" font-family="sans-serif" font-weight="700">Feedback</text>
+<text x="150" y="124" text-anchor="middle" fill="#5B3FCC" font-size="8" font-family="sans-serif">Loop</text>
+<!-- connecting arrows -->
+<path d="M168,52 Q195,55 208,70" fill="none" stroke="#5B3FCC" stroke-width="1.5" marker-end="url(#a3)"/>
+<defs><marker id="a3" markerWidth="5" markerHeight="5" refX="2.5" refY="2.5" orient="auto"><path d="M0,0 L5,2.5 L0,5 Z" fill="#5B3FCC"/></marker></defs>
+<path d="M225,103 Q225,130 218,143" fill="none" stroke="#9B8EE8" stroke-width="1.5" marker-end="url(#a4)"/>
+<defs><marker id="a4" markerWidth="5" markerHeight="5" refX="2.5" refY="2.5" orient="auto"><path d="M0,0 L5,2.5 L0,5 Z" fill="#9B8EE8"/></marker></defs>
+<path d="M190,170 Q150,180 110,170" fill="none" stroke="#5B3FCC" stroke-width="1.5" marker-end="url(#a5)"/>
+<defs><marker id="a5" markerWidth="5" markerHeight="5" refX="2.5" refY="2.5" orient="auto"><path d="M0,0 L5,2.5 L0,5 Z" fill="#5B3FCC"/></marker></defs>
+<path d="M75,143 Q72,115 76,98" fill="none" stroke="#9B8EE8" stroke-width="1.5" marker-end="url(#a6)"/>
+<defs><marker id="a6" markerWidth="5" markerHeight="5" refX="2.5" refY="2.5" orient="auto"><path d="M0,0 L5,2.5 L0,5 Z" fill="#9B8EE8"/></marker></defs>
+<path d="M98,65 Q120,50 132,48" fill="none" stroke="#00d4aa" stroke-width="1.5" marker-end="url(#a7)"/>
+<defs><marker id="a7" markerWidth="5" markerHeight="5" refX="2.5" refY="2.5" orient="auto"><path d="M0,0 L5,2.5 L0,5 Z" fill="#00d4aa"/></marker></defs>
+</svg>

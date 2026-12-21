@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#F5F7FA"/>
+  <rect x="0" y="0" width="400" height="28" fill="#2E4057"/>
+  <text x="12" y="19" font-family="Arial" font-size="12" fill="white" font-weight="bold">원가회계 — 부문별 · 개별 · 종합원가계산</text>
+  <!-- Cost flow -->
+  <rect x="10" y="36" width="380" height="60" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="10" y="36" width="380" height="16" fill="#2E4057"/>
+  <text x="16" y="48" font-family="Arial" font-size="9" fill="white" font-weight="bold">원가 3요소 → 제조원가명세서 → 손익계산서</text>
+  <!-- 3 cost elements -->
+  <rect x="18" y="56" width="70" height="32" fill="#DDEEFF" rx="3"/>
+  <text x="53" y="68" font-family="Arial" font-size="8" fill="#2B579A" text-anchor="middle" font-weight="bold">직접재료비</text>
+  <text x="53" y="81" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">원재료 투입</text>
+  <text x="96" y="75" font-family="Arial" font-size="12" fill="#888">+</text>
+  <rect x="105" y="56" width="70" height="32" fill="#FFE0CC" rx="3"/>
+  <text x="140" y="68" font-family="Arial" font-size="8" fill="#C74B00" text-anchor="middle" font-weight="bold">직접노무비</text>
+  <text x="140" y="81" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">작업자 임금</text>
+  <text x="183" y="75" font-family="Arial" font-size="12" fill="#888">+</text>
+  <rect x="192" y="56" width="70" height="32" fill="#E2F0D9" rx="3"/>
+  <text x="227" y="68" font-family="Arial" font-size="8" fill="#217346" text-anchor="middle" font-weight="bold">제조간접비</text>
+  <text x="227" y="81" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">공장 전기료</text>
+  <text x="270" y="75" font-family="Arial" font-size="12" fill="#888">=</text>
+  <rect x="278" y="52" width="105" height="40" fill="#2E4057" rx="3"/>
+  <text x="330" y="68" font-family="Arial" font-size="9" fill="white" text-anchor="middle" font-weight="bold">제조원가</text>
+  <text x="330" y="83" font-family="Arial" font-size="8" fill="rgba(255,255,255,0.8)" text-anchor="middle">당기총제조원가</text>
+  <!-- Individual vs Process costing -->
+  <rect x="10" y="105" width="185" height="140" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="10" y="105" width="185" height="16" fill="#4472C4"/>
+  <text x="16" y="117" font-family="Arial" font-size="9" fill="white" font-weight="bold">개별원가계산</text>
+  <text x="16" y="133" font-family="Arial" font-size="8" fill="#555">→ 수주생산 방식 (건설, 항공)</text>
+  <rect x="16" y="138" width="173" height="50" fill="#EFF3FB" rx="2"/>
+  <text x="22" y="151" font-family="Arial" font-size="8" fill="#2B579A" font-weight="bold">작업지시서 #001</text>
+  <text x="22" y="163" font-family="Arial" font-size="7" fill="#555">직접재료비: 200,000</text>
+  <text x="22" y="174" font-family="Arial" font-size="7" fill="#555">직접노무비: 150,000</text>
+  <text x="22" y="185" font-family="Arial" font-size="7" fill="#555">제조간접비배부: 100,000</text>
+  <line x1="16" y1="190" x2="183" y2="190" stroke="#4472C4" stroke-width="1"/>
+  <text x="22" y="202" font-family="Arial" font-size="8" fill="#4472C4" font-weight="bold">제품원가: 450,000</text>
+  <text x="16" y="218" font-family="Arial" font-size="7" fill="#777">배부율 = 예정간접비 ÷ 예정기준조업도</text>
+  <text x="16" y="230" font-family="Arial" font-size="7" fill="#777">배부액 = 배부율 × 실제기준조업도</text>
+  <!-- Process costing -->
+  <rect x="205" y="105" width="185" height="140" fill="white" stroke="#D0D0D0" stroke-width="1" rx="2"/>
+  <rect x="205" y="105" width="185" height="16" fill="#ED7D31"/>
+  <text x="211" y="117" font-family="Arial" font-size="9" fill="white" font-weight="bold">종합원가계산</text>
+  <text x="211" y="133" font-family="Arial" font-size="8" fill="#555">→ 연속대량생산 (제지, 정유)</text>
+  <rect x="211" y="138" width="173" height="50" fill="#FFF3CD" rx="2"/>
+  <text x="217" y="151" font-family="Arial" font-size="8" fill="#856404" font-weight="bold">완성품환산량 계산</text>
+  <text x="217" y="163" font-family="Arial" font-size="7" fill="#555">기초재공품: 100개 (완성도 60%)</text>
+  <text x="217" y="174" font-family="Arial" font-size="7" fill="#555">당기투입: 900개</text>
+  <text x="217" y="185" font-family="Arial" font-size="7" fill="#555">기말재공품: 200개 (완성도 40%)</text>
+  <line x1="211" y1="190" x2="378" y2="190" stroke="#ED7D31" stroke-width="1"/>
+  <text x="217" y="202" font-family="Arial" font-size="7" fill="#ED7D31" font-weight="bold">평균법 / 선입선출법 적용</text>
+  <text x="211" y="218" font-family="Arial" font-size="7" fill="#777">단위원가 = 총원가 ÷ 완성품환산량</text>
+  <text x="211" y="230" font-family="Arial" font-size="7" fill="#777">완성품원가 = 단위원가 × 완성품수량</text>
+</svg>
