@@ -5,7 +5,7 @@ name: 검사와 미리보기
 on:
   pull_request_target:
     branches: [main]
-    types: [opened, synchronize, reopened, labeled]
+    types: [opened, synchronize, reopened]
 permissions:
   contents: read
   pull-requests: write
@@ -15,16 +15,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 본사판 받기
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with: { path: base, persist-credentials: false }
       - name: 확인 요청판 받기
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: pr
           ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with: { python-version: '3.12' }
       - name: 검사
         run: |
@@ -34,23 +34,24 @@ jobs:
           CI: '1'
           CHECK_ROOT: ${{ github.workspace }}/pr
           CHECK_BASE: ${{ github.event.pull_request.base.sha }}
-          ALLOW_HQ: ${{ contains(github.event.pull_request.labels.*.name, '본사') && '1' || '0' }}
+          # 본사(관리자 tkdwns1379)가 보낸 요청만 본사 파일 수정 허용 — 라벨은 쓰기 권한이면 누구나 붙일 수 있어서 안 씀
+          ALLOW_HQ: ${{ github.event.pull_request.user.login == 'tkdwns1379' && '1' || '0' }}
   preview:
     needs: check
     runs-on: ubuntu-latest
     steps:
       - name: 본사판 받기
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with: { path: base, persist-credentials: false }
       - name: 확인 요청판 받기
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: pr
           ref: ${{ github.event.pull_request.head.sha }}
           persist-credentials: false
       - name: site 폴더만 바꿔 끼우기
         run: rm -rf base/site && mv pr/site base/site && rm -rf pr
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with: { node-version: 22 }
       - name: 미리보기 올리기
         working-directory: base
@@ -59,7 +60,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       - name: 미리보기 주소 남기기
-        uses: actions/github-script@v7
+        uses: actions/github-script@v8
         with:
           script: |
             const n = context.issue.number;
