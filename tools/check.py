@@ -1,20 +1,23 @@
 # 지점 사이트 검사 — 부원장님 클로드 코드가 올리기 전에, GitHub가 확인 요청마다 돌린다.
 # 사용: python tools/check.py            (내 컴퓨터: 아직 안 올린 것까지)
 #       CHECK_BASE=origin/main python tools/check.py   (GitHub)
-# 실패: 내 지점 폴더 밖 수정 · 20MB 넘는 파일 · 새로 깨진 사진/링크 경로
+# 실패: 내 지점 폴더 밖 수정 · 25MiB 넘는 파일(사이트 한도) · 새로 깨진 사진/링크 경로
+# 주의: 20MB 넘는 파일
 # 주의: 가격 · 국비 · 「보장」류 표현 (실패는 아님, 본사가 보고 판단)
 import os, re, subprocess, sys
+from urllib.parse import unquote
 
 sys.stdout.reconfigure(encoding='utf-8')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BR = ['gangnam', 'hongdae', 'busan', 'daegu', 'daejeon', 'gwangju', 'suwon', 'ilsan', 'ulsan', 'nowon', 'bundang', 'ansan', 'anyang', 'cheonan', 'cheongju']
-MAX = 20 * 1024 * 1024
+MAX = 25 * 1024 * 1024   # Cloudflare 파일 하나 한도
+BIG = 20 * 1024 * 1024
 WARN = [(r'\d[\d,]*\s*만?\s*원(?![가-힣])', '가격·금액'), (r'수강료|할인|무료', '가격·할인'), (r'국비', '국비 지원'),
         (r'보장|100\s*%|무조건|반드시\s*합격', '보장·단정 표현')]
 
 
 def git(*a, ok=False):
-    r = subprocess.run(['git', *a], cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
+    r = subprocess.run(['git', '-c', 'core.quotepath=false', *a], cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
     if r.returncode and not ok:
         print('git 오류:', ' '.join(a), r.stderr.strip()); sys.exit(2)
     return r.stdout
@@ -63,8 +66,13 @@ if os.environ.get('ALLOW_HQ') != '1':
 # 2) 파일 크기
 for p in changed:
     fp = os.path.join(ROOT, p)
-    if os.path.isfile(fp) and os.path.getsize(fp) > MAX:
-        fail.append(f'파일이 너무 커요({os.path.getsize(fp) / 1048576:.1f}MB, 20MB 이하로): {p}')
+    if not os.path.isfile(fp):
+        continue
+    n = os.path.getsize(fp)
+    if n > MAX:
+        fail.append(f'파일이 너무 커서 사이트에 안 올라가요({n / 1048576:.1f}MB, 25MB 넘음): {p}')
+    elif n > BIG:
+        warn.append(f'{p}: 파일이 커요({n / 1048576:.1f}MB). 사진이면 줄여 주세요')
 
 # 3) 새로 깨진 사진·링크 경로 (원래 깨져 있던 건 빼고)
 REF = re.compile(r'''(?:src|href|poster)\s*=\s*["']([^"'#?]+)''', re.I)
@@ -74,7 +82,7 @@ def broken(html, path):
     out = set()
     d = os.path.dirname(path)
     for u in REF.findall(html):
-        u = u.strip()
+        u = unquote(u.strip())
         if not u or SKIP.match(u):
             continue
         t = os.path.normpath(os.path.join(ROOT, 'site', u.lstrip('/')) if u.startswith('/') else os.path.join(ROOT, d, u))
@@ -93,11 +101,9 @@ for p in changed:
     if new_b:
         fail.append(f'{p}: 없는 파일을 가리켜요 → ' + ', '.join(sorted(new_b)[:8]))
     # 4) 새로 들어간 문장에서 주의 표현
-    added = []
-    for ln in git('diff', BASE, '--', p, ok=True).splitlines() if not os.environ.get('CI') or old else []:
-        if ln.startswith('+') and not ln.startswith('+++'):
-            added.append(ln[1:])
-    if not old:
+    if old:
+        added = [ln[1:] for ln in git('diff', BASE, '--', p, ok=True).splitlines() if ln.startswith('+') and not ln.startswith('+++')]
+    else:
         added = [now]
     text = re.sub(r'<script.*?</script>|<style.*?</style>|<[^>]+>', ' ', '\n'.join(added), flags=re.S)
     for pat, nm in WARN:
