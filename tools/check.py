@@ -4,6 +4,7 @@
 # 실패: 내 지점 폴더 밖 수정 · 25MiB 넘는 파일(사이트 한도) · 새로 깨진 사진/링크 경로
 # 주의: 20MB 넘는 파일
 # 주의: 가격 · 국비 · 「보장」류 표현 (실패는 아님, 본사가 보고 판단)
+# ALLOW_HQ=1: 본사가 보낸 요청(본사 파일 수정 허용) — GitHub에서는 요청 보낸 사람 아이디로 정함
 import os, re, subprocess, sys
 from urllib.parse import unquote
 
