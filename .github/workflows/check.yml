@@ -1,33 +1,59 @@
 # 지점이 확인 요청을 보내면: 검사 + 미리보기 주소 만들기
+# 보안: pull_request_target이라 이 파일·검사 도구·배포 설정은 언제나 main(본사 확인본)의 것을 쓴다.
+#       확인 요청에서 가져오는 건 site/ 폴더(정적 파일)뿐이고, 그 안의 코드는 실행하지 않는다.
 name: 검사와 미리보기
 on:
-  pull_request:
+  pull_request_target:
     branches: [main]
     types: [opened, synchronize, reopened, labeled]
 permissions:
   contents: read
   pull-requests: write
+concurrency: { group: 'pr-${{ github.event.number }}', cancel-in-progress: true }
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }
+      - name: 본사판 받기
+        uses: actions/checkout@v4
+        with: { path: base, persist-credentials: false }
+      - name: 확인 요청판 받기
+        uses: actions/checkout@v4
+        with:
+          path: pr
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - name: 검사
-        run: python tools/check.py
+        run: |
+          git -C pr fetch -q origin ${{ github.event.pull_request.base.sha }}
+          python base/tools/check.py
         env:
-          CHECK_BASE: origin/${{ github.base_ref }}
+          CI: '1'
+          CHECK_ROOT: ${{ github.workspace }}/pr
+          CHECK_BASE: ${{ github.event.pull_request.base.sha }}
           ALLOW_HQ: ${{ contains(github.event.pull_request.labels.*.name, '본사') && '1' || '0' }}
   preview:
     needs: check
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: 본사판 받기
+        uses: actions/checkout@v4
+        with: { path: base, persist-credentials: false }
+      - name: 확인 요청판 받기
+        uses: actions/checkout@v4
+        with:
+          path: pr
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: site 폴더만 바꿔 끼우기
+        run: rm -rf base/site && mv pr/site base/site && rm -rf pr
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: 미리보기 올리기
+        working-directory: base
         run: npx --yes wrangler@4 versions upload --preview-alias pr-${{ github.event.number }}
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
