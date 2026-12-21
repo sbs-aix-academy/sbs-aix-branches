@@ -8,7 +8,8 @@ import os, re, subprocess, sys
 from urllib.parse import unquote
 
 sys.stdout.reconfigure(encoding='utf-8')
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# CHECK_ROOT: GitHub에서 본사판 검사 도구로 지점이 올린 폴더를 검사할 때
+ROOT = os.environ.get('CHECK_ROOT') or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BR = ['gangnam', 'hongdae', 'busan', 'daegu', 'daejeon', 'gwangju', 'suwon', 'ilsan', 'ulsan', 'nowon', 'bundang', 'ansan', 'anyang', 'cheonan', 'cheongju']
 MAX = 25 * 1024 * 1024   # Cloudflare 파일 하나 한도
 BIG = 20 * 1024 * 1024
